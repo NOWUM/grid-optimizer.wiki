@@ -1,4 +1,69 @@
 Welcome to the grid-optimizer wiki!
 
+# Konzept
+## Anwendungsfall
+Dimensionierung eines Fernwärmenetzes unter Berücksichtigung der Kosten. Die Software soll über eine Webseite plattformunabhängig genutzt werden können.
 
+## Funktionsumfang
+- Nutzerfreundliche Bedienmöglichkeiten über Webseite und visuelle Aufbereitung
+- Berechnungen je Rohrabschnitt (auf Basis eines Leitungstyps)
+  - Wärmeverluste
+  - Druckverluste (Sommer und Winter getrennt?)
+- Optimierung des Gesamtnetzes indem die einzelnen Rohrabschnitte hinsichtlich der Kosten optimiert werden 
+  - Wahl verschiedener Leitungstypen für Rohrabschnitte
+  - Minimierung Gesamtkosten (auf Basis der gewählten Rohre)
 
+## Eingabe
+- Netzplan des Fernwärmenetzes bestehend aus Flussrichtung, Länge und Art der Verbauung je Leitung. (Daraus ergeben sich dann die einzelnen Rohrabschnitte und die benötigte Energie)
+- Abnehmer
+  - Anschluss ans Netz
+  - Fläche für Raumwärme und Warmwasserbedarf
+  - ggf. über Abnehmergruppen vereinfacht
+- Kosten für [genormte](http://www.gohl.de/fileadmin/VORLAGEN/basisdokumente/de/040%20Nennweite%20von%20Rohren-deutsch.pdf) Leitungstypen (oder sind die auch [konstant](https://www.ingenieur.de/fachmedien/bwk/energieversorgung/dimensionierung-von-fernwaermenetzen/)?)
+- Weitere benötigte Parameter (tbd)
+  - Vorlauftemperatur (?)
+  - Rücklauftemperatur (?)
+  - Temperaturdaten
+  - ...
+
+## Verarbeitung
+- Überprüfung der Eingabeparameter auf Korrektheit
+  - Validierung des Leitungsnetzes
+  - Validierung der zusätzlichen Parameter
+- Berechnung des Wärmebedarfs (aus Raumfläche + Wasserbedarf)
+- Berechnung von Wärmeverlusten bei gewählten Leitungstyp und Länge
+- Berechnung von Druckverlusten (Sommer und Winter getrennt?)
+- Optimierung des Gesamtnetzes 
+  - Test verschiedener Leitungstypen für Rohrabschnitte
+  - Minimierung der Kosten
+
+## Ausgabe
+- Gesamtkosten
+- Gesamte Netzlänge 
+- Je Leitungstyp Summe über
+  - Länge
+  - Kosten
+- Je Rohrabschnitt
+  - Leitungstyp
+  - Wärmeverluste
+  - Energiemenge
+  - Massenstrom
+  - Kosten
+- Je Knotenpunkt
+  - Summe der angeschlossenen Leitungslänge
+  - Summe der Energiemenge
+  - Massenstrom
+  - Kosten 
+
+## Erweiterungsmöglichkeiten
+- Optimierung des Leitungsnetzes. Wo müssten die Leitungen im Idealfall liegen und in welche Richtung fließt die Energie?
+- Dimensionierung einer Erzeugungsanlage (auf Basis der Anschlussnutzer + Leitungsnetz)
+
+## Quellen 
+[[1] Dimensionierung von Fernwärmenetzen](https://www.ingenieur.de/fachmedien/bwk/energieversorgung/dimensionierung-von-fernwaermenetzen/)
+
+[[2] Diverse Berechnungsformeln](https://www.schweizer-fn.de/rohr/rohrleitung/rohrleitung.php) TODO oder Formeln in altem Vorlesungssatz finden
+
+## Fragen
+- Wie setzen sich laufende Kosten eines Fernwärmenetzes zusammen? Optimieren wir unser Netz auf Basis der Investitionskosten oder verwenden wir zusätzlich die laufenden Kosten für x Jahre?
+- Gehören die Wärmeverluste zu der Optimierung der Netzdimensionierung oder zur Kraftwerksoptimierung?
