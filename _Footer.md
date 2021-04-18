@@ -1,0 +1,1 @@
+Documentation unclear? Missing a section? Found something outdated? Create an Issue [here](https://github.com/fhac-ewi/grid-optimizer/issues/new). 
