@@ -67,3 +67,10 @@ Dimensionierung eines Fernwärmenetzes unter Berücksichtigung der Kosten. Die S
 ## Fragen
 - Wie setzen sich laufende Kosten eines Fernwärmenetzes zusammen? Optimieren wir unser Netz auf Basis der Investitionskosten oder verwenden wir zusätzlich die laufenden Kosten für x Jahre?
 - Gehören die Wärmeverluste zu der Optimierung der Netzdimensionierung oder zur Kraftwerksoptimierung?
+
+## Aufgabenpakete
+- ~~Schöne, einfach zu bedienende~~ Bedienbare Benutzeroberfläche
+- Programmschnittstelle (siehe Sektion Eingabe)
+- Implementierung verschiedener Berechnungsformeln (siehe Sektion Verarbeitung)
+- Ausgabe der berechneten Werte (siehe Sektion Ausgabe)
+- Dokumentation & Test der Software
