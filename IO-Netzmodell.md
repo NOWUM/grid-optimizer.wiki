@@ -16,7 +16,7 @@ Thema Optimierung Netztopologie und Erzeugerdimensionierung sind darin noch nich
   - spezif. Investkosten Netz als f(Durchmesser) TODO Bild S.2
   - Betriebskosten Netz in €/a las f(Investkosten), dito? Netzpumpe
   - Investkosten Netzpumpe(n) als f(Leistung) in €/kW TODO Bild S.2
-- geschätzte Wärmeerzeugungskosten p_Wärme,var in €/kWh (kostant, zur Berechnung Wärmeverlustkosten)
+- geschätzte Wärmeerzeugungskosten p_Wärme,var in €/kWh (konstant, zur Berechnung Wärmeverlustkosten)
 - Lebensdauer Betriebsmittel (Netz, Netzpumpe) in a
 - kalkul. Zinssatz (WACC) in %
 - Temperaturzeitreihe (Tagesmittelwerte Lufttemperatur)
@@ -26,7 +26,7 @@ Thema Optimierung Netztopologie und Erzeugerdimensionierung sind darin noch nich
 - min. Durckverlust an Abnahmestelle (Wärmetauscher) in bar (0,5-1 bar)
 
 ## Berechnen
-- Wärmebedarfs_ (Zeitreihen ) der einzelnen Abnahmestellen
+- Wärmebedarfsganglinien (Zeitreihen) der einzelnen Abnahmestellen
   - SCP-Verfahren
   - Alternativ: einige Typtage und deren Häufigkeit
   - Q(mit Punkt drauf)_Wärme,Abnahmestelle,t
@@ -46,13 +46,13 @@ K3: Druckverlust in Abzweig 1 = Abzweig 2
 K4: Druckverlust in Abzweig 1 = Abzweig 2
   - gilt auch für Abzweige vor Abnahmestellen (_)
   - im Auslegungsfall des Netzes sollte Netz abgeglichen sein (alle Kunden bekommen benötigten Massenstrom)
-  - durch Regelventile (-> Durchflusserweiterung? = erhöhter Durckverlust) bei Abnahmestellen wird Massenstrom und Durckverlust eingestellt
+  - durch Regelventile (-> Durchflusserweiterung = erhöhter Durckverlust) bei Abnahmestellen wird Massenstrom und Durckverlust eingestellt
   - wenn Durchmesser überall gleich wäre -> Pfad mit höchster Durckverlust = kritischer Pfad
 
 ## Output
 - optim. Durchmesser je Teilanschnitt
 - be_ Pumpleistung (kWd)
-- Druckverlust Auslegungsfall, Sommerfall, Jahresdurchschnitt (_/Zeitreihe)
+- Druckverlust Auslegungsfall, Sommerfall, Jahresdurchschnitt (Ganglinie/Zeitreihe)
 - Dito Wärmeverlust
 - Dito Massestrom (gesamt)
 - Wärmeverlust p.a. in MWh
