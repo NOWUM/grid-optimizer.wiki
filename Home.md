@@ -1,5 +1,10 @@
 Welcome to the grid-optimizer wiki!
 
+Unfortunately, this wiki is written in the German language. Maybe the Google Translator will help with reading. Sorry about that! 😔
+
+
+***
+
 # Konzept
 ## Anwendungsfall
 Dimensionierung eines Fernwärmenetzes unter Berücksichtigung der Kosten. Die Software soll über eine Webseite plattformunabhängig genutzt werden können.
