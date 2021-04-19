@@ -1,2 +1,62 @@
-# Input
-- Abbilden diverser Netztopologien (z.B. Strahlennetz)
+Der folgende ist ein erster Aufschlag bezüglich des Thema Optimierung Netzdurchmesser. 
+Thema Optimierung Netztopologie und Erzeugerdimensionierung sind darin noch nicht adressiert.
+
+## Input
+- Abbilden diverser Netztopologien (Strahlennetz)
+  - TODO Bild einfügen S.1 oben
+  - Abfrage der Netztopologie/-hierarchie (z.B. über geeignete Nomenklatur?)
+  - ggf. Abbilden von Netz_kanten (Bögen, Querschnittsverzweigungen? -> nur bzgl. Druckverlust)
+- Energie- und Leistungsbedarf individuell je Abnahmestelle je Strang
+  - ggf. vereinfachen für identische Abnahmestellen je Strang
+- Vorlauftemperatur (-verlauf) des Netzes (an Einspeisestelle):
+  - TODO Bild S.1 unten
+  - als f(Außentemperatur)
+- Rücklauftemperatur des Netzes: s.o.
+- Kostenfunktionen:
+  - spezif. Investkosten Netz als f(Durchmesser) TODO Bild S.2
+  - Betriebskosten Netz in €/a las f(Investkosten), dito? Netzpumpe
+  - Investkosten Netzpumpe(n) als f(Leistung) in €/kW TODO Bild S.2
+- geschätzte Wärmeerzeugungskosten p_Wärme,var in €/kWh (kostant, zur Berechnung Wärmeverlustkosten)
+- Lebensdauer Betriebsmittel (Netz, Netzpumpe) in a
+- kalkul. Zinssatz (WACC) in %
+- Temperaturzeitreihe (Tagesmittelwerte Lufttemperatur)
+- (hydr. + elektr.) Wirkungsgrad der Pumpe
+- Strompreis in €/MWh bzw. ct/kWh
+- Durchschnitt Länge Hausanschlussleitungen in m
+- min. Durckverlust an Abnahmestelle (Wärmetauscher) in bar (0,5-1 bar)
+
+## Berechnen
+- Wärmebedarfs_ (Zeitreihen ) der einzelnen Abnahmestellen
+  - SCP-Verfahren
+  - Alternativ: einige Typtage und deren Häufigkeit
+  - Q(mit Punkt drauf)_Wärme,Abnahmestelle,t
+- Massenstrom in Abnahmestelle,t, Masseströme je Strang, Teilabschnitt,t
+- Druckverlust je Teilabschnitt (zwischen Knoten/Abnahmestelle) (VL+RL)
+- Druckverlust im kritischen Pfad,t
+- Pumpleistung,t
+- Summe der Kosten (Annuität _, Netz + Pumpe, Betrieb. Netz + Pumpe, var. Kosten (Pumpstrom, Erzeugung Wärmeverluste)) als f(Druchmesser)
+- Durchmesser je Teilabschnitt (Minimierung Jahreskosten)
+  - Annhame: spezif. Durckverlust delta p/l als Teilabschnitten im kritischen Pfad ungefähr gleich
+- Durckverlust und Durchmesser in Strängen abseits kritischen Pfad
+- Regel: Druckverluste in jedem Abzweig eines Knoten sind immer gleich groß
+  - TODO Bild S.4
+  - BSP: K1: Durckverlust in Teilnetz 1 = Teilnetz 2 = Teilnetz 3
+K2: Druckverlust in Teilnetz 1 = Abzweig 2
+K3: Druckverlust in Abzweig 1 = Abzweig 2
+K4: Druckverlust in Abzweig 1 = Abzweig 2
+  - gilt auch für Abzweige vor Abnahmestellen (_)
+  - im Auslegungsfall des Netzes sollte Netz abgeglichen sein (alle Kunden bekommen benötigten Massenstrom)
+  - durch Regelventile (-> Durchflusserweiterung? = erhöhter Durckverlust) bei Abnahmestellen wird Massenstrom und Durckverlust eingestellt
+  - wenn Durchmesser überall gleich wäre -> Pfad mit höchster Durckverlust = kritischer Pfad
+
+## Output
+- optim. Durchmesser je Teilanschnitt
+- be_ Pumpleistung (kWd)
+- Druckverlust Auslegungsfall, Sommerfall, Jahresdurchschnitt (_/Zeitreihe)
+- Dito Wärmeverlust
+- Dito Massestrom (gesamt)
+- Wärmeverlust p.a. in MWh
+- Pumpstrom p.a. in MWh
+- Annuität Investkosten Netz, Pumpe; Betriebsmittel Netz, Pumpe; Stromkosten Pumpe, Wärmeerzeugungskosten Netzverluste (Jahressumme & Zeitreihe)
+(- ggf. + Sensitivität)
+
