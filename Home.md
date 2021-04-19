@@ -58,6 +58,7 @@ Dimensionierung eines Fernwärmenetzes unter Berücksichtigung der Kosten. Die S
 ## Erweiterungsmöglichkeiten
 - Optimierung des Leitungsnetzes. Wo müssten die Leitungen im Idealfall liegen und in welche Richtung fließt die Energie?
 - Dimensionierung einer Erzeugungsanlage (auf Basis der Anschlussnutzer + Leitungsnetz)
+- Mehrere Erzeugungsanlagen optimieren anhand der Nachfragekurve
 
 ## Quellen 
 [[1] Dimensionierung von Fernwärmenetzen](https://www.ingenieur.de/fachmedien/bwk/energieversorgung/dimensionierung-von-fernwaermenetzen/)
