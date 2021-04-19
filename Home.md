@@ -17,18 +17,21 @@ Dimensionierung eines Fernwärmenetzes unter Berücksichtigung der Kosten. Die S
 - Netzplan des Fernwärmenetzes bestehend aus Flussrichtung, Länge und Art der Verbauung je Leitung. (Daraus ergeben sich dann die einzelnen Rohrabschnitte und die benötigte Energie)
 - Abnehmer
   - Anschluss ans Netz
-  - Fläche für Raumwärme und Warmwasserbedarf
-  - ggf. über Abnehmergruppen vereinfacht
+  - Fläche für Raumwärme und Warmwasserbedarf ==> Wärmeverbrauch in stündlicher Struktur
+  - Druckverlust bei Kunden
+  - (ggf. über Abnehmergruppen vereinfacht)
 - Kosten für [genormte](http://www.gohl.de/fileadmin/VORLAGEN/basisdokumente/de/040%20Nennweite%20von%20Rohren-deutsch.pdf) Leitungstypen (oder sind die auch [konstant](https://www.ingenieur.de/fachmedien/bwk/energieversorgung/dimensionierung-von-fernwaermenetzen/)?)
 - Weitere benötigte Parameter (tbd)
-  - Vorlauftemperatur (?)
-  - Rücklauftemperatur (?)
+  - Vorlauftemperatur 
+  - Rücklauftemperatur 
   - Temperaturdaten
+  - Dämmstärke der Rohre
   - ...
 
 ## Verarbeitung
 - Überprüfung der Eingabeparameter auf Korrektheit
   - Validierung des Leitungsnetzes
+  - Validierung der Parameter je Abnehmer
   - Validierung der zusätzlichen Parameter
 - Berechnung des Wärmebedarfs (aus Raumfläche + Wasserbedarf)
 - Berechnung von Wärmeverlusten bei gewählten Leitungstyp und Länge
@@ -45,6 +48,7 @@ Dimensionierung eines Fernwärmenetzes unter Berücksichtigung der Kosten. Die S
   - Kosten
 - Je Rohrabschnitt
   - Leitungstyp
+  - Dämmstärke (aktuell vorgegeben)
   - Wärmeverluste
   - Energiemenge
   - Massenstrom
@@ -56,6 +60,7 @@ Dimensionierung eines Fernwärmenetzes unter Berücksichtigung der Kosten. Die S
   - Kosten 
 
 ## Erweiterungsmöglichkeiten
+- Dämmstärke berechnen lassen
 - Optimierung des Leitungsnetzes. Wo müssten die Leitungen im Idealfall liegen und in welche Richtung fließt die Energie?
 - Dimensionierung einer Erzeugungsanlage (auf Basis der Anschlussnutzer + Leitungsnetz)
 - Mehrere Erzeugungsanlagen optimieren anhand der Nachfragekurve
