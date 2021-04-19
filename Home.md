@@ -5,6 +5,9 @@ Unfortunately, this wiki is written in the German language. Maybe the Google Tra
 
 ***
 
+# Aktuelle Fragen
+- Gibt es nur eine Pumpe (am Anfang) und ist die Lage relevant?
+
 # Konzept
 ## Anwendungsfall
 Dimensionierung eines Fernwärmenetzes unter Berücksichtigung der Kosten. Die Software soll über eine Webseite plattformunabhängig genutzt werden können.
