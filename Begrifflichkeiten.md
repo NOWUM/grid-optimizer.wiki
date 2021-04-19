@@ -2,4 +2,10 @@
 
 ## Massenstrom
 
+## Dämmstärke
+
+## Investitionskosten Fernwärmenetz
+
+## Pumpstromkosten
+
 ## ...
