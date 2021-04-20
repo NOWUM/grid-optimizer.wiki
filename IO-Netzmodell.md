@@ -5,7 +5,7 @@ Thema Optimierung Netztopologie und Erzeugerdimensionierung sind darin noch nich
 - Abbilden diverser Netztopologien (Strahlennetz)
   - TODO Bild einfügen S.1 oben
   - Abfrage der Netztopologie/-hierarchie (z.B. über geeignete Nomenklatur?)
-  - TODO ggf. Abbilden von Netz_kanten (Bögen, Querschnittsverzweigungen? -> nur bzgl. Druckverlust)
+  - TODO ggf. Abbilden von Netzeinbauten (Bögen, Querschnittsveränderungen -> nur bzgl. Druckverlust)
 - Energie- und Leistungsbedarf individuell je Abnahmestelle je Strang
   - ggf. vereinfachen für identische Abnahmestellen je Strang
 - Vorlauftemperatur (-verlauf) des Netzes (an Einspeisestelle):
@@ -34,7 +34,7 @@ Thema Optimierung Netztopologie und Erzeugerdimensionierung sind darin noch nich
 - Druckverlust je Teilabschnitt (zwischen Knoten/Abnahmestelle) (VL+RL)
 - Druckverlust im kritischen Pfad,t
 - Pumpleistung,t
-- Summe der Kosten (Annuität Last_ (TODO ?), Netz + Pumpe, Betrieb. Netz + Pumpe, var. Kosten (Pumpstrom, Erzeugung Wärmeverluste)) als f(Druchmesser)
+- Summe der Kosten (Annuität Invest, Netz + Pumpe, Betrieb. Netz + Pumpe, var. Kosten (Pumpstrom, Erzeugung Wärmeverluste)) als f(Druchmesser)
 - Durchmesser je Teilabschnitt (Minimierung Jahreskosten)
   - Annahme: spezif. Druckverlust delta p/l als Teilabschnitten im kritischen Pfad ungefähr gleich
 - Druckverlust und Durchmesser in Strängen abseits kritischen Pfad
@@ -45,9 +45,9 @@ Thema Optimierung Netztopologie und Erzeugerdimensionierung sind darin noch nich
       - K2: Druckverlust in Teilnetz 1 = Abzweig 2
       - K3: Druckverlust in Abzweig 1 = Abzweig 2
       - K4: Druckverlust in Abzweig 1 = Abzweig 2
-  - gilt auch für Abzweige vor Abnahmestellen (_)
+  - gilt auch für Abzweige vor Abnahmestellen (überall)
   - im Auslegungsfall des Netzes sollte Netz abgeglichen sein (alle Kunden bekommen benötigten Massenstrom)
-  - durch Regelventile (-> Durchflusserweiterung = erhöhter Druckverlust) bei Abnahmestellen wird Massenstrom und Druckverlust eingestellt
+  - durch Regelventile (-> Durchflussminderung = erhöhter Druckverlust) bei Abnahmestellen wird Massenstrom und Druckverlust eingestellt
   - wenn Durchmesser überall gleich wäre -> Pfad mit höchstem Druckverlust = kritischer Pfad
 
 ## Output
