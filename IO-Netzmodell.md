@@ -3,19 +3,19 @@ Thema Optimierung Netztopologie und Erzeugerdimensionierung sind darin noch nich
 
 ## Input
 - Abbilden diverser Netztopologien (Strahlennetz)
-  - TODO Bild einfügen S.1 oben
+  - [[images/IO-Schnittstellen-01.PNG]]
   - Abfrage der Netztopologie/-hierarchie (z.B. über geeignete Nomenklatur?)
   - TODO ggf. Abbilden von Netzeinbauten (Bögen, Querschnittsveränderungen -> nur bzgl. Druckverlust)
 - Energie- und Leistungsbedarf individuell je Abnahmestelle je Strang
   - ggf. vereinfachen für identische Abnahmestellen je Strang
 - Vorlauftemperatur (-verlauf) des Netzes (an Einspeisestelle):
-  - TODO Bild S.1 unten
+  - [[images/IO-Schnittstellen-02.PNG]]
   - als f(Außentemperatur)
 - Rücklauftemperatur des Netzes: s.o.
 - Kostenfunktionen:
-  - spezif. Investkosten Netz als f(Durchmesser) TODO Bild S.2
+  - spezif. Investkosten Netz als f(Durchmesser) [[images/IO-Schnittstellen-03.PNG]]
   - Betriebskosten Netz in €/a las f(Investkosten), dito? Netzpumpe
-  - Investkosten Netzpumpe(n) als f(Leistung) in €/kW TODO Bild S.2
+  - Investkosten Netzpumpe(n) als f(Leistung) in €/kW [[images/IO-Schnittstellen-04.PNG]]
 - geschätzte Wärmeerzeugungskosten p_Wärme,var in €/kWh (konstant, zur Berechnung Wärmeverlustkosten)
 - Lebensdauer Betriebsmittel (Netz, Netzpumpe) in a
 - kalkul. Zinssatz (WACC) in %
@@ -39,7 +39,7 @@ Thema Optimierung Netztopologie und Erzeugerdimensionierung sind darin noch nich
   - Annahme: spezif. Druckverlust delta p/l als Teilabschnitten im kritischen Pfad ungefähr gleich
 - Druckverlust und Durchmesser in Strängen abseits kritischen Pfad
 - Regel: Druckverluste in jedem Abzweig eines Knoten sind immer gleich groß
-  - TODO Bild S.4
+  - [[images/IO-Schnittstellen-05.PNG]]
   - Beispiel 
       - K1: Druckverlust in Teilnetz 1 = Teilnetz 2 = Teilnetz 3 
       - K2: Druckverlust in Teilnetz 1 = Abzweig 2
