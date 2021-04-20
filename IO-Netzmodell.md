@@ -5,7 +5,7 @@ Thema Optimierung Netztopologie und Erzeugerdimensionierung sind darin noch nich
 - Abbilden diverser Netztopologien (Strahlennetz)
   - TODO Bild einfügen S.1 oben
   - Abfrage der Netztopologie/-hierarchie (z.B. über geeignete Nomenklatur?)
-  - ggf. Abbilden von Netz_kanten (Bögen, Querschnittsverzweigungen? -> nur bzgl. Druckverlust)
+  - TODO ggf. Abbilden von Netz_kanten (Bögen, Querschnittsverzweigungen? -> nur bzgl. Druckverlust)
 - Energie- und Leistungsbedarf individuell je Abnahmestelle je Strang
   - ggf. vereinfachen für identische Abnahmestellen je Strang
 - Vorlauftemperatur (-verlauf) des Netzes (an Einspeisestelle):
@@ -23,35 +23,36 @@ Thema Optimierung Netztopologie und Erzeugerdimensionierung sind darin noch nich
 - (hydr. + elektr.) Wirkungsgrad der Pumpe
 - Strompreis in €/MWh bzw. ct/kWh
 - Durchschnitt Länge Hausanschlussleitungen in m
-- min. Durckverlust an Abnahmestelle (Wärmetauscher) in bar (0,5-1 bar)
+- min. Druckverlust an Abnahmestelle (Wärmetauscher) in Bar (0,5-1 Bar)
 
 ## Berechnen
 - Wärmebedarfsganglinien (Zeitreihen) der einzelnen Abnahmestellen
-  - SCP-Verfahren
+  - SLP-Verfahren
   - Alternativ: einige Typtage und deren Häufigkeit
   - Q(mit Punkt drauf)_Wärme,Abnahmestelle,t
 - Massenstrom in Abnahmestelle,t, Masseströme je Strang, Teilabschnitt,t
 - Druckverlust je Teilabschnitt (zwischen Knoten/Abnahmestelle) (VL+RL)
 - Druckverlust im kritischen Pfad,t
 - Pumpleistung,t
-- Summe der Kosten (Annuität _, Netz + Pumpe, Betrieb. Netz + Pumpe, var. Kosten (Pumpstrom, Erzeugung Wärmeverluste)) als f(Druchmesser)
+- Summe der Kosten (Annuität Last_ (TODO ?), Netz + Pumpe, Betrieb. Netz + Pumpe, var. Kosten (Pumpstrom, Erzeugung Wärmeverluste)) als f(Druchmesser)
 - Durchmesser je Teilabschnitt (Minimierung Jahreskosten)
-  - Annhame: spezif. Durckverlust delta p/l als Teilabschnitten im kritischen Pfad ungefähr gleich
-- Durckverlust und Durchmesser in Strängen abseits kritischen Pfad
+  - Annahme: spezif. Druckverlust delta p/l als Teilabschnitten im kritischen Pfad ungefähr gleich
+- Druckverlust und Durchmesser in Strängen abseits kritischen Pfad
 - Regel: Druckverluste in jedem Abzweig eines Knoten sind immer gleich groß
   - TODO Bild S.4
-  - BSP: K1: Durckverlust in Teilnetz 1 = Teilnetz 2 = Teilnetz 3
-K2: Druckverlust in Teilnetz 1 = Abzweig 2
-K3: Druckverlust in Abzweig 1 = Abzweig 2
-K4: Druckverlust in Abzweig 1 = Abzweig 2
+  - Beispiel 
+      - K1: Druckverlust in Teilnetz 1 = Teilnetz 2 = Teilnetz 3 
+      - K2: Druckverlust in Teilnetz 1 = Abzweig 2
+      - K3: Druckverlust in Abzweig 1 = Abzweig 2
+      - K4: Druckverlust in Abzweig 1 = Abzweig 2
   - gilt auch für Abzweige vor Abnahmestellen (_)
   - im Auslegungsfall des Netzes sollte Netz abgeglichen sein (alle Kunden bekommen benötigten Massenstrom)
-  - durch Regelventile (-> Durchflusserweiterung = erhöhter Durckverlust) bei Abnahmestellen wird Massenstrom und Durckverlust eingestellt
-  - wenn Durchmesser überall gleich wäre -> Pfad mit höchster Durckverlust = kritischer Pfad
+  - durch Regelventile (-> Durchflusserweiterung = erhöhter Druckverlust) bei Abnahmestellen wird Massenstrom und Druckverlust eingestellt
+  - wenn Durchmesser überall gleich wäre -> Pfad mit höchstem Druckverlust = kritischer Pfad
 
 ## Output
 - optim. Durchmesser je Teilanschnitt
-- be_ Pumpleistung (kWd)
+- benötigte Pumpleistung (kWd)
 - Druckverlust Auslegungsfall, Sommerfall, Jahresdurchschnitt (Ganglinie/Zeitreihe)
 - Dito Wärmeverlust
 - Dito Massestrom (gesamt)
