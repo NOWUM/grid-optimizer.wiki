@@ -14,10 +14,19 @@ Bei der Berechnung müssen u.a:
 Der Massenstrom oder Massenfluss, beschreibt die Masse eines Mediums, dass sich pro Zeiteinheit durch einen bestimmten Querschnitt bewegt.
 Die Bewegung des Mediums erfolgt kontinuierlich und in einer laminaren Strömung.
 
-**Formel Massenstrom:**
-> ![](https://blog.studyflix.de/wp-content/ql-cache/quicklatex.com-63c56351b4bd78d7d6791a308149df6f_l3.png)
+**Grundgleichung Massenstrom**
+> _q_m = m° = dm/dt_
+
+Der Massenstrom kann auch mit dem Volumenstrom in Zusammenhang gebracht werden. Ausgehend von der Kontinuitätsgleichung erfolgt die Herleitung dieser Verhältnisse. Mit der Dichte des Mediums kann der Massenstrom berechnet werden. Zusätzlich wird die Strömungsgeschwindigkeit benötigt.
+
+**Formel Massenstrom und Volumenstrom**
+> _m° = p * V° = p * v * A_
 
 ## Wärmeleistung
+Unter Wärmeleistung versteht man den Anteil an Leistung der als Wärme nutzbar ist. Die Wärmeleistung entspricht der Wärmebelastung abzüglich der Verluste durch unvollständige Verbrennung, Restwärme in Abgasen und der Wärmeverluste des Wärmeerzeugers.
+
+**Formel Wärmeleistung**
+>_Q° = (m * c * ∆T)
 
 ## Dämmstärke
 
