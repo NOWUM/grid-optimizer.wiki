@@ -29,6 +29,12 @@ Unter Wärmeleistung versteht man den Anteil an Leistung der als Wärme nutzbar 
 >_Q° = (m * c * ∆T)
 
 ## Dämmstärke
+Zur Begrenzung der Wärmeverluste von Heizungs- und Warmwasserrohrleitungen schreibt das Gebäudeenergiegesetz "GEG" [[1]](https://www.rockwool.com/de/rat-und-tat/vertiefendes-wissen/energieeffizienz/daemmung-heizungs-und-warmwasserleitungen/geg/) als gesetzliche Grundlage eine Dämmung des Heizungs- bzw. Warmwassersystems vor. Die Dämmdicken werden in Abhängigkeit vom Rohrdurchmesser vorgegeben.
+
+Es dürfen nur Dämmstoffe zum Einsatz kommen, die einen amtlich anerkannten Rechenwert der Wärmeleitfähigkeit bei 40 °C von 0,035 W/(m•K) aufweisen. Werden Dämmstoffe mit schlechteren Dämmeigenschaften eingesetzt, müssen die Dämmstoffdicken entsprechend größer dimensioniert werden.
+
+**Formel Dammstärke**
+>  ?
 
 ## Investitionskosten Fernwärmenetz
 
