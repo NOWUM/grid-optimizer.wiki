@@ -40,4 +40,10 @@ Es dürfen nur Dämmstoffe zum Einsatz kommen, die einen amtlich anerkannten Rec
 
 ## Pumpstromkosten
 
+## SLP Standardlastprofil
+Aufteilung des Energiebedarfs im Jahr. Stellt die Daten Monatsweise, Studenweise und in 15 Minuten Slots zur Verfügung.
+
+https://www.ggv-energie.de/cms/netz/allgemeine-daten/netzbilanzierung-download-aller-profile.php
+
+
 ## ...
