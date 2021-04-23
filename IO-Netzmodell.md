@@ -1,13 +1,15 @@
 Der folgende ist ein erster Aufschlag bezüglich des Thema Optimierung Netzdurchmesser. 
 Thema Optimierung Netztopologie und Erzeugerdimensionierung sind darin noch nicht adressiert.
 
+_**Anmerkung**: Die einzelnen Punkte werden sukzessive durch die Marker ❌, ⌛, ✔️ gekennzeichnet. Dies zeigt den jeweiligen Fortschritt an._
+
 ## Input
-- Abbilden diverser Netztopologien (Strahlennetz)
+- Abbilden diverser Netztopologien (Strahlennetz) ✔️
   - [[images/IO-Schnittstellen-01.PNG]]
   - Abfrage der Netztopologie/-hierarchie (z.B. über geeignete Nomenklatur?)
   - TODO ggf. Abbilden von Netzeinbauten (Bögen, Querschnittsveränderungen -> nur bzgl. Druckverlust)
-- Energie- und Leistungsbedarf individuell je Abnahmestelle je Strang
-  - ggf. vereinfachen für identische Abnahmestellen je Strang
+- Energie- und Leistungsbedarf individuell je Abnahmestelle je Strang ✔️
+  - ggf. vereinfachen für identische Abnahmestellen je Strang ⌛
 - Vorlauftemperatur (-verlauf) des Netzes (an Einspeisestelle):
   - [[images/IO-Schnittstellen-02.PNG]]
   - als f(Außentemperatur)
