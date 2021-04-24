@@ -39,10 +39,15 @@ Es dürfen nur Dämmstoffe zum Einsatz kommen, die einen amtlich anerkannten Rec
 > d_m = (d_a + d_i)/2
 
 > s = Rohrwandstärke
+
 > p = Innendruck (N/mm^2)
+
 > d_m = Mittlerer Rohrdurchmesser (mm)
+
 > d_a = Rohraußendurchmesser (mm)
+
 > d_i = Rohrinnendurchmesser (mm)
+
 > σ_zul = zul. Spannung (N/mm^2)
 
 
