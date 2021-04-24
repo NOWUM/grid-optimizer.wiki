@@ -34,7 +34,7 @@ Zur Begrenzung der Wärmeverluste von Heizungs- und Warmwasserrohrleitungen schr
 Es dürfen nur Dämmstoffe zum Einsatz kommen, die einen amtlich anerkannten Rechenwert der Wärmeleitfähigkeit bei 40 °C von 0,035 W/(m•K) aufweisen. Werden Dämmstoffe mit schlechteren Dämmeigenschaften eingesetzt, müssen die Dämmstoffdicken entsprechend größer dimensioniert werden.
 
 **Formel Dammstärke**
->  ?
+>  ![](C:\Users\deuts\OneDrive\Desktop)
 
 ## Investitionskosten Fernwärmenetz
 
