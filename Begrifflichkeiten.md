@@ -38,7 +38,7 @@ Es dürfen nur Dämmstoffe zum Einsatz kommen, die einen amtlich anerkannten Rec
 
 > d_m = (d_a + d_i)/2
 
-> s = Rohrwandstärke
+> s = Rohrwandstärke (mm)
 
 > p = Innendruck (N/mm^2)
 
