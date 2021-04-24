@@ -21,7 +21,7 @@ _**Anmerkung**: Die einzelnen Punkte werden sukzessive durch die Marker ❌, ⌛
 - geschätzte Wärmeerzeugungskosten p_Wärme,var in €/kWh (konstant, zur Berechnung Wärmeverlustkosten)
 - Lebensdauer Betriebsmittel (Netz, Netzpumpe) in a
 - kalkul. Zinssatz (WACC) in %
-- Temperaturzeitreihe (Tagesmittelwerte Lufttemperatur)
+- Temperaturzeitreihe (Tagesmittelwerte Lufttemperatur) ⌛ _(im ersten Schritt wird der Temperaturverlauf im Backend vorgegeben)_
 - (hydr. + elektr.) Wirkungsgrad der Pumpe
 - Strompreis in €/MWh bzw. ct/kWh
 - Durchschnitt Länge Hausanschlussleitungen in m ✔️ _(hier müssen eigene Pipes gezogen werden)_
