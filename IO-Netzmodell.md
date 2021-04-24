@@ -1,7 +1,7 @@
 Der folgende ist ein erster Aufschlag bezüglich des Thema Optimierung Netzdurchmesser. 
 Thema Optimierung Netztopologie und Erzeugerdimensionierung sind darin noch nicht adressiert.
 
-_**Anmerkung**: Die einzelnen Punkte werden sukzessive durch die Marker ❌, ⌛, ✔️ gekennzeichnet. Dies zeigt den jeweiligen Fortschritt an._
+_**Anmerkung**: Die einzelnen Punkte werden sukzessive durch die Marker ❌, ⌛, ✔️ gekennzeichnet. Dies zeigt den jeweiligen Fortschritt an. Zusätzliche Kommentare zu den einzelnen Punkten sind hinter dem jeweiligen Marker in kursiver Schrift angegeben._
 
 ## Input
 - Abbilden diverser Netztopologien (Strahlennetz) ✔️
@@ -12,8 +12,8 @@ _**Anmerkung**: Die einzelnen Punkte werden sukzessive durch die Marker ❌, ⌛
   - ggf. vereinfachen für identische Abnahmestellen je Strang ⌛
 - Vorlauftemperatur (-verlauf) des Netzes (an Einspeisestelle):
   - [[images/IO-Schnittstellen-02.PNG]]
-  - als f(Außentemperatur)
-- Rücklauftemperatur des Netzes: s.o.
+  - als f(Außentemperatur) ✔️
+- Rücklauftemperatur des Netzes: s.o. ✔️
 - Kostenfunktionen:
   - spezif. Investkosten Netz als f(Durchmesser) [[images/IO-Schnittstellen-03.PNG]]
   - Betriebskosten Netz in €/a las f(Investkosten), dito? Netzpumpe
@@ -24,8 +24,8 @@ _**Anmerkung**: Die einzelnen Punkte werden sukzessive durch die Marker ❌, ⌛
 - Temperaturzeitreihe (Tagesmittelwerte Lufttemperatur)
 - (hydr. + elektr.) Wirkungsgrad der Pumpe
 - Strompreis in €/MWh bzw. ct/kWh
-- Durchschnitt Länge Hausanschlussleitungen in m
-- min. Druckverlust an Abnahmestelle (Wärmetauscher) in Bar (0,5-1 Bar)
+- Durchschnitt Länge Hausanschlussleitungen in m ✔️ _(hier müssen eigene Pipes gezogen werden)_
+- min. Druckverlust an Abnahmestelle (Wärmetauscher) in Bar (0,5-1 Bar) ✔️ _(wird je output node angegeben)_
 
 ## Berechnen
 - Wärmebedarfsganglinien (Zeitreihen) der einzelnen Abnahmestellen
