@@ -50,6 +50,12 @@ Es dürfen nur Dämmstoffe zum Einsatz kommen, die einen amtlich anerkannten Rec
 
 > σ_zul = zul. Spannung (N/mm^2)
 
+> σ_zul = (R/v)
+
+> R = Streckgrenze N/mm^2
+
+> v = Sicherheitszahl
+
 
 ## Investitionskosten Fernwärmenetz
 
