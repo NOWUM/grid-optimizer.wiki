@@ -7,6 +7,7 @@ Unfortunately, this wiki is written in the German language. Maybe the Google Tra
 
 # Aktuelle Fragen
 - Gibt es nur eine Pumpe (am Anfang) und ist die Lage relevant?
+- Kann jeder beliebige Durchmesser für Leitungen angenommen werden oder nur die Dinger nach Norm? Sollte dann statt der Kostenfunktion k(Durchmesser) nicht besser für die 6(?) Typen die Investkosten pro Meter angegeben werden? 
 
 # Konzept
 ## Anwendungsfall
