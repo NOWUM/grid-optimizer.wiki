@@ -57,8 +57,12 @@ Es dürfen nur Dämmstoffe zum Einsatz kommen, die einen amtlich anerkannten Rec
 > S = Sicherheitszahl
 
 Im Maschinenbau wird häufig die 0,2%-Dehngrenze (Rp0,2) als maßgeblicher Werkstoffkennwert für den Beginn ausgeprägter plastischer Verformungen zugrunde gelegt. Je nach Material ist Rp_0.2 unterschiedlich. Z. B: Für ST37-Stahltyp ist Rp_0.2 = 235 N/mm^2.
-Die Sicherheitszahl liegt typischerweise 1,2 bis 2,0.
+
+Die Streck- bzw. Dehngrenze eines Werkstoffs stellt die Belastungsgrenze dar, bis zu der ein Material bei statischer Belastung plastisch nicht verformt wird. Trotzdem dürfen Bauteile nicht so dimensioniert werden, dass die auftretenden Zugkräfte bis an die Belastungsgrenze gehen. Die Bauteile müssen so dimensioniert werden, dass stets eine Sicherheitsreserve vorhanden ist und die zulässige Zugspannung wesentlich geringer ist, als die Streckgrenze bzw. Dehngrenze es theoretisch erlauben würde. Die Sicherheitszahl liegt typischerweise 1,2 bis 2,0.
+
 Mehr Details: https://bilder.buecher.de/zusatz/23/23563/23563174_lese_1.pdf, S. 14
+
+Grundlage zum Verständnis: https://www.cnc-lehrgang.de/zugbeanspruchung/
 
 
 ## Investitionskosten Fernwärmenetz
