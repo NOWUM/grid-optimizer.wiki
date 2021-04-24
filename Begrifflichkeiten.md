@@ -50,11 +50,15 @@ Es dürfen nur Dämmstoffe zum Einsatz kommen, die einen amtlich anerkannten Rec
 
 > σ_zul = zul. Spannung (N/mm^2)
 
-> σ_zul = (R/s)
+> σ_zul = (Rp_0.2/S)
 
-> R = Streckgrenze N/mm^2
+> Rp_0.2 = Dehngrenze N/mm^2
 
-> s = Sicherheitszahl
+> S = Sicherheitszahl
+
+Im Maschinenbau wird häufig die 0,2%-Dehngrenze (Rp0,2) als maßgeblicher Werkstoffkennwert für den Beginn ausgeprägter plastischer Verformungen zugrunde gelegt. Je nach Material ist Rp_0.2 unterschiedlich. Z. B: Für ST37-Stahltyp ist Rp_0.2 = 235 N/mm^2.
+Die Sicherheitszahl liegt typischerweise 1,2 bis 2,0.
+Mehr Details: https://bilder.buecher.de/zusatz/23/23563/23563174_lese_1.pdf, S. 14
 
 
 ## Investitionskosten Fernwärmenetz
