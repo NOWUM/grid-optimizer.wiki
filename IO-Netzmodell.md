@@ -5,31 +5,33 @@ _**Anmerkung**: Die einzelnen Punkte werden sukzessive durch die Marker ❌, ⌛
 
 ## Input
 - Abbilden diverser Netztopologien (Strahlennetz) ✔️
-  - [[images/IO-Schnittstellen-01.PNG]]
   - Abfrage der Netztopologie/-hierarchie (z.B. über geeignete Nomenklatur?)
   - TODO ggf. Abbilden von Netzeinbauten (Bögen, Querschnittsveränderungen -> nur bzgl. Druckverlust)
+  [[images/IO-Schnittstellen-01.PNG]]
 - Energie- und Leistungsbedarf individuell je Abnahmestelle je Strang ✔️
   - ggf. vereinfachen für identische Abnahmestellen je Strang ⌛
 - Vorlauftemperatur (-verlauf) des Netzes (an Einspeisestelle):
-  - [[images/IO-Schnittstellen-02.PNG]]
   - als f(Außentemperatur) ✔️
+  [[images/IO-Schnittstellen-02.PNG]]
 - Rücklauftemperatur des Netzes: s.o. ✔️
 - Kostenfunktionen:
-  - spezif. Investkosten Netz als f(Durchmesser) [[images/IO-Schnittstellen-03.PNG]]
-  - Betriebskosten Netz in €/a las f(Investkosten), dito? Netzpumpe
-  - Investkosten Netzpumpe(n) als f(Leistung) in €/kW [[images/IO-Schnittstellen-04.PNG]]
-- geschätzte Wärmeerzeugungskosten p_Wärme,var in €/kWh (konstant, zur Berechnung Wärmeverlustkosten)
-- Lebensdauer Betriebsmittel (Netz, Netzpumpe) in a
-- kalkul. Zinssatz (WACC) in %
+  - spezif. Investkosten Netz als f(Durchmesser) ✔️
+  [[images/IO-Schnittstellen-03.PNG]]
+  - Betriebskosten Netz in €/a las f(Investkosten), dito? Netzpumpe ✔️
+  - Investkosten Netzpumpe(n) als f(Leistung) in €/kW ✔️
+  [[images/IO-Schnittstellen-04.PNG]]
+- geschätzte Wärmeerzeugungskosten p_Wärme,var in €/kWh (konstant, zur Berechnung Wärmeverlustkosten) ✔️
+- Lebensdauer Betriebsmittel (Netz, Netzpumpe) in a ✔️
+- kalkul. Zinssatz (WACC) in % ✔️
 - Temperaturzeitreihe (Tagesmittelwerte Lufttemperatur) ⌛ _(im ersten Schritt wird der Temperaturverlauf im Backend vorgegeben)_
-- (hydr. + elektr.) Wirkungsgrad der Pumpe
-- Strompreis in €/MWh bzw. ct/kWh
+- (hydr. + elektr.) Wirkungsgrad der Pumpe ✔️
+- Strompreis in €/MWh bzw. ct/kWh ✔️
 - Durchschnitt Länge Hausanschlussleitungen in m ✔️ _(hier müssen eigene Pipes gezogen werden)_
 - min. Druckverlust an Abnahmestelle (Wärmetauscher) in Bar (0,5-1 Bar) ✔️ _(wird je output node angegeben)_
 
 ## Berechnen
 - Wärmebedarfsganglinien (Zeitreihen) der einzelnen Abnahmestellen
-  - SLP-Verfahren
+  - SLP-Verfahren ✔️
   - Alternativ: einige Typtage und deren Häufigkeit
   - Q(mit Punkt drauf)_Wärme,Abnahmestelle,t
 - Massenstrom in Abnahmestelle,t, Masseströme je Strang, Teilabschnitt,t
