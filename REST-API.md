@@ -15,3 +15,33 @@ Auf dieser Seite sind die Endpunkte der REST API erläutert. Diese werden aktuel
 | Methode       | POST | 
 | Body          | `GridRequest` |  
 | Response      | Status 200 |  
+
+## SLP API
+| Endpunkt      | `/api/profiles/names` | 
+| ------------- |-------------| 
+| Beschreibung  | Gibt die Namen der verfügbaren Standardlastprofile zurück. |
+| Methode       | GET | 
+| Body          | - |  
+| Response      | List<String> | 
+
+| Endpunkt      | `/api/profiles/profile/{name}` | 
+| ------------- |-------------| 
+| Beschreibung  | Gibt ein Standardlastprofil mit seiner Verteilung zurück. |
+| Methode       | GET | 
+| Body          | - |  
+| Response      | LoadProfile | 
+
+## Temperature API
+| Endpunkt      | `/api/temperature/keys` | 
+| ------------- |-------------| 
+| Beschreibung  | Gibt die Namen der verfügbaren Temperaturzeitreihen zurück. |
+| Methode       | GET | 
+| Body          | - |  
+| Response      | List<String> | 
+
+| Endpunkt      | `/api/temperature/series/{name}` | 
+| ------------- |-------------| 
+| Beschreibung  | Gibt eine Temperaturzeitreihe zurück. |
+| Methode       | GET | 
+| Body          | - |  
+| Response      | TemperatureTimeSeries | 
