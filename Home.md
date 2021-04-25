@@ -9,6 +9,7 @@ Unfortunately, this wiki is written in the German language. Maybe the Google Tra
 - Gibt es nur eine Pumpe (am Anfang) und ist die Lage relevant?
 - Kann jeder beliebige Durchmesser für Leitungen angenommen werden oder nur die Dinger nach Norm? Sollte dann statt der Kostenfunktion k(Durchmesser) nicht besser für die 6(?) Typen die Investkosten pro Meter angegeben werden? 
 - Der Energiebedarf wird anhand des SLP Profils berechnet. Die Input-Energie jedoch hingegen anhand der Temperaturzeitreihe. In meinem Kopf passt das nicht zu 100% übereinander. 
+- Temperaturserie vorerst statisch. Wir haben die Werte vom Schemm fürs Jahr 2018 (ohne 29.02.) genommen. Dies sind (jetzt) 365 Tagesmittelwerte. Ok? Oder müsste man auf Stunden runtergehen? -> Folglich werde ich die Aufteilung mit dem SLP Verfahren nach Tagen machen.
 
 # Konzept
 ## Anwendungsfall
