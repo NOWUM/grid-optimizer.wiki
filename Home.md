@@ -11,6 +11,10 @@ Unfortunately, this wiki is written in the German language. Maybe the Google Tra
 - Der Energiebedarf wird anhand des SLP Profils berechnet. Die Input-Energie jedoch hingegen anhand der Temperaturzeitreihe. In meinem Kopf passt das nicht zu 100% übereinander. 
 - Temperaturserie vorerst statisch. Wir haben die Werte vom Schemm fürs Jahr 2018 (ohne 29.02.) genommen. Dies sind (jetzt) 365 Tagesmittelwerte. Ok? Oder müsste man auf Stunden runtergehen? -> Folglich werde ich die Aufteilung mit dem SLP Verfahren nach Tagen machen.
 
+# Nützliche Links
+
+https://www.ingenieur.de/fachmedien/bwk/energieversorgung/dimensionierung-von-fernwaermenetzen/
+
 # Konzept
 ## Anwendungsfall
 Dimensionierung eines Fernwärmenetzes unter Berücksichtigung der Kosten. Die Software soll über eine Webseite plattformunabhängig genutzt werden können.
