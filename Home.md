@@ -7,10 +7,15 @@ Unfortunately, this wiki is written in the German language. Maybe the Google Tra
 
 # Aktuelle Fragen
 - Gibt es nur eine Pumpe (am Anfang) und ist die Lage relevant?
+  > Antwort: Eine Pumpe direkt am Erzeuger. Dort dann auch die Funktionen für das Ding angeben.
 - Kann jeder beliebige Durchmesser für Leitungen angenommen werden oder nur die Dinger nach Norm? Sollte dann statt der Kostenfunktion k(Durchmesser) nicht besser für die 6(?) Typen die Investkosten pro Meter angegeben werden? 
+  > Antwort: Nein, Kostenfunktion bleibt. Aber es gibt nur eine Handvoll gültiger Durchmesser für den dann alles ausgewertet wird.
 - Der Energiebedarf wird anhand des SLP Profils berechnet. Die Input-Energie jedoch hingegen anhand der Temperaturzeitreihe. In meinem Kopf passt das nicht zu 100% übereinander. 
+  > Antwort: Ok.
 - Temperaturserie vorerst statisch. Wir haben die Werte vom Schemm fürs Jahr 2018 genommen. Dies sind 365 Tagesmittelwerte. Ok? Oder müsste man auf Stunden runtergehen? -> Folglich werde ich die Aufteilung mit dem SLP Verfahren nach Tagen machen.
+  > Antwort: Temperaturzeitreihe bleibt bei 365 TMKs, das Lastprofil bleibt bei Stunden. Massenstrom usw. auf Stundenbasis berechnen.
 - Ist der Massenstrom abhängig vom Durchmesser? (Energieverlusten)
+  > Antwort: Ja aber nein. Wir nehmen hier statische Werte an oder sowas.
 
 # Nützliche Links
 
