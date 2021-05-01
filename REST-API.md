@@ -16,6 +16,13 @@ Auf dieser Seite sind die Endpunkte der REST API erläutert. Diese werden aktuel
 | Body          | `GridRequest` |  
 | Response      | Status 200 |  
 
+| Endpunkt      | `/api/grid/massenstrom` | 
+| ------------- |-------------| 
+| Beschreibung  | Ermittelt zu dem Grid den maximalen Massenstrom auf Stundenbasis. Dieser wird in Abhängigkeit der Außentemperatur und der daraus resultierenden Vorlauf/Rücklauftemperatur sowie dem Wärmebedarf berechnet. |
+| Methode       | POST | 
+| Body          | `GridRequest` |  
+| Response      | `MassenstromResponse` |  
+
 ## SLP API
 | Endpunkt      | `/api/profiles/names` | 
 | ------------- |-------------| 
