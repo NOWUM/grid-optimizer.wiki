@@ -1,5 +1,12 @@
+### Nutze den Grid-Optimizer online: https://grid-optimizer.herokuapp.com/
+Alternativ kannst du diesen bei dir auf deinem Computer ausführen. Eine genaue Anleitung findest du [hier](https://github.com/fhac-ewi/grid-optimizer#self-hosted).
+
+# Beschreibung der Funktionen
+
 ## Netz abbilden
-Im Reiter `Editor` kann das Netz abgebildet werden. Dort kann über den Button mit dem Pfeil nach oben in der Wolke eine Datei mit einem schon erstellten Netz hochladen und so das schon erstellte Netz bearbeiten.
+Im Reiter `Editor` kann das Netz abgebildet werden. Es kann direkt mit der Modellierung eines neuen Netzes begonnen werden. 
+
+Alternativ kann ein bereits modelliertes und als `.json` Datei gespeichertes Netz per Drag & Drop oder den Button `Wolke ↑` geladen werden. Die bereits begonnene Modellierung/Optimierung kann so fortgeführt werden.
 
 Links am Rand gibt es 3 Arten an Netzpunkten einfügen:
 - Mit einem Input kann dem Netz eine Erzeugungsanlage mit einem Namen, einem Warmwasserbedarf? und einem Durckverlust? hinzugefügt werden. Die Erzeuger sind im Netz grün dargestellt.
@@ -8,7 +15,7 @@ Links am Rand gibt es 3 Arten an Netzpunkten einfügen:
 
 Um diese Netzpunkte zu verknüpfen, werden Verbindungen (ausgehend vom roten Kasten des Ausgangspunktes zu einem blauen Eingangspunkt) gezogen. Diese stellen Leitungen dar und werden deshalb mit einer Rohrlänge, die eingegeben wird, versehen.
 
-Jederzeit kann der aktuelle Stand des erzeugten Netzes heruntergeladen (über den Button mit dem Pfeil nach unten in der Wolke) und so zwischengespeichert werden.
+Jederzeit kann der aktuelle Stand des erzeugten Netzes über den Button `Wolke ↓` als `.json` Datei heruntergeladen und so für die spätere Verwendung gespeichert werden.
 
 ## Meta Daten
 Im Reiter `Meta Daten` können diese (z.B. bisher Isolationsdicke und die Temperaturzeitreihe) spezifiziert werden.
