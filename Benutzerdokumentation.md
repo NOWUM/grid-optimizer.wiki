@@ -1,5 +1,3 @@
-# Benutzerdokumentation
-
 ## Netz abbilden
 Im Reiter Editor kann das Netz abgebildet werden. Dort kann über den Button mit dem Pfeil nach oben in der Wolke eine Datei mit einem schon erstellten Netz hochladen und so das schon erstellte Netz bearbeiten.
 
