@@ -1,6 +1,6 @@
 # Benutzerdokumentation
 
-##Netz abbilden
+## Netz abbilden
 Im Reiter Editor kann das Netz abgebildet werden. Dort kann über den Button mit dem Pfeil nach oben in der Wolke eine Datei mit einem schon erstellten Netz hochladen und so das schon erstellte Netz bearbeiten.
 
 Links am Rand gibt es 3 Arten an Netzpunkten einfügen:
@@ -12,7 +12,7 @@ Um diese Netzpunkte zu verknüpfen, werden Verbindungen (ausgehend vom roten Kas
 
 Jederzeit kann der aktuelle Stand des erzeugten Netzes heruntergeladen (über den Button mit dem Pfeil nach unten in der Wolke) und so z.B. zwischengespeichert werden.
 
-##Meta Daten
+## Meta Daten
 Im Reiter Meta Daten können diese (z.B. bisher Isolationsdicke und Druckverlust pro Output) spezifiziert werden.
 
-##Optimierung
+## Optimierung
