@@ -9,7 +9,7 @@ Im Reiter `Editor` kann das Netz abgebildet werden. Es kann direkt mit der Model
 Alternativ kann ein bereits modelliertes und als `.json` Datei gespeichertes Netz per Drag & Drop oder den Button `Wolke ↑` geladen werden. Die bereits begonnene Modellierung/Optimierung kann so fortgeführt werden.
 
 Links am Rand gibt es 3 Arten an Netzpunkten einfügen:
-- Mit einem Input kann dem Netz eine Erzeugungsanlage mit einem Namen, einem Warmwasserbedarf? und einem Durckverlust? hinzugefügt werden. Die Erzeuger sind im Netz grün dargestellt.
+- Mit einem Input kann dem Netz eine Erzeugungsanlage mit einem Namen, einer Vorlauf- und einer Rücklauftemperatur hinzugefügt werden. Die Erzeuger sind im Netz grün dargestellt.
 - Ein Intermediate ist ein Knoten- bzw. Streckenpunkt im Netz, der nur einen Namen hat. Diese werden im Netz gelb dargestellt.
 - Die letzte Art ist ein Output, der einen Kunden mit einem Namen, einem Warmwasserbedarf, Druckverlust und einem Profil abbildet. Im Netz sind diese rot.
 
