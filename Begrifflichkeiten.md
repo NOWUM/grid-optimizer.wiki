@@ -10,13 +10,15 @@ Bei der Berechnung müssen u.a:
 **Formel Wärmebedarf**
 > Jahres-Heizwärmebedarf = [Gradtagsfaktor x (Transmissionswärmeverlust + Lüftungswärmeverlust)] – [Nutzungsgrad interner Gewinne x (solare Gewinne + interne Gewinne)] in Kilowattstunden pro Jahr.
 
+> Gesamt Wärmebedarf = Raumwärme + Warmwasser
+
 > Raumwärme = Transmissionswärmeverlust + Lüftungsverluste
 > Transmissionswärmeverluste = k*A*∆v mit Wärmedurchgangskoeffizient k und Temperaturdifferenz ∆v (Formel Wohnfläche * 2,79(k) * ∆v)
 > Lüftungswärmeverluste = n*V*p_L*c_(p,L)*∆v mit Luftwechselrate n (Formel: 0,2*Wohnfläche * 2,5 /3600 * Luftdichte* Wärmekapazität*∆v*1000)
 
->Warmwasser = Heizungsbedarf + Warmwasserbedarf
+> Warmwasser = Heizungsbedarf + Warmwasserbedarf
 > Heizungsbedarf = Anzahl Häuser* Wohnfläche/1000 * Wärmeerzeugung-Heizung (Wärmeerzeugung-Heizung = 219,27 kWh/m^2)
-> Heizungsbedarf = Anzahl Häuser* Wohnfläche/1000 * Wärmeerzeugung-Wasser(Wärmeerzeugung-Wasser= 52,47 kWh/m^2)
+> Warmwasserbedarf = Anzahl Häuser* Wohnfläche/1000 * Wärmeerzeugung-Wasser(Wärmeerzeugung-Wasser= 52,47 kWh/m^2)
 
 ## Massenstrom
 Der Massenstrom oder Massenfluss, beschreibt die Masse eines Mediums, dass sich pro Zeiteinheit durch einen bestimmten Querschnitt bewegt.
