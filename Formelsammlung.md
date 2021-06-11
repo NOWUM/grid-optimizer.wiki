@@ -20,8 +20,6 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 > Dicht von Wasser p = 997 [kg/m^3]
 
 ## Strömungsgeschwindigkeit sv
-<img src="https://latex.codecogs.com/svg.image?sv&space;=&space;\frac{vs}{(\frac{d}{2})^2&space;*&space;\pi}" title="sv = \frac{vs}{(\frac{d}{2})^2 * \pi}" /> 
-
 <img src="https://latex.codecogs.com/svg.image?sv&space;=&space;\frac{vs}{(\frac{d}{2})^2&space;*&space;\pi}&space;*&space;1.000.000" title="sv = \frac{vs}{(\frac{d}{2})^2 * \pi} * 1.000.000" />
 [m/s]
 
@@ -32,9 +30,8 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 ## Durckverluste in Rohrleitung
 <img src="https://latex.codecogs.com/svg.image?l_{Druck}&space;=&space;\frac{\frac{\lambda&space;*s*&space;p*&space;&space;sv^2}{2d}}{100.000}" title="l_{Druck} = \frac{\frac{\lambda *s* p* sv^2}{2d}}{100.000}" />
 
-<img src="https://latex.codecogs.com/svg.image?l_{Druck}&space;=&space;\frac{\frac{\lambda&space;*s*&space;p*&space;sv^2}{2d}}{100.000}*1.000" title="l_{Druck} = \frac{\frac{\lambda *s* p* sv^2}{2d}}{100.000}*1.000" />
-
-[kg/s^2*m = bar]
+<img src="https://latex.codecogs.com/svg.image?l_{Druck}&space;=&space;\frac{\frac{\lambda&space;*s*&space;p*&space;sv^2}{2d*1.000}}{100.000}" title="l_{Druck} = \frac{\frac{\lambda *s* p* sv^2}{2d*1.000}}{100.000}" />
+[pascal]
 
 > Rohrwiderstandsbeiwert <img src="https://latex.codecogs.com/svg.image?\lambda&space;" title="\lambda " /> = 0,15 
 
@@ -48,14 +45,13 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 
 ## Druckverluste in einem Knoten <img src="https://latex.codecogs.com/svg.image?l_{Knoten}" title="l_{Knoten}" />
 Der Druckverlust an einem Knoten ist das Maximum aller Druckverluste der angeschlossenen Rohre. Sollte kein Rohr angeschlossen sein, ist der Druckverlust 0.
-[kg/s^2*m = bar]
+[pascal]
 
 ## benötigte Pumpleistung Q_pump
-<img src="https://latex.codecogs.com/svg.image?Q_{Pump}&space;=&space;l_{Druck}&space;*&space;vs&space;*&space;100.000" title="Q_{Pump} = l_{Druck} * vs * 100.000" />
 <img src="https://latex.codecogs.com/svg.image?Q_{Pump}&space;=&space;l_{Druck}&space;*&space;vs&space;*&space;1000" title="Q_{Pump} = l_{Druck} * vs * 1000" />
 [kW]
 
-> Druckverlust in den Rohrleitungen <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [kg/s^2*m = bar]
+> Druckverlust in den Rohrleitungen <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [pascal]
 
 > Volumenstrom vs [m^3/s]
 
