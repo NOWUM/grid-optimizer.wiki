@@ -46,7 +46,7 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 
 > Rohrinnendurchmesser [mm]
 
-## Druckverluste in einem Knoten 
+## Druckverluste in einem Knoten <img src="https://latex.codecogs.com/svg.image?l_{Knoten}" title="l_{Knoten}" />
 Der Druckverlust an einem Knoten ist das Maximum aller Druckverluste der angeschlossenen Rohre. Sollte kein Rohr angeschlossen sein, ist der Druckverlust 0.
 [kg/s^2*m = bar]
 
@@ -58,6 +58,19 @@ Der Druckverlust an einem Knoten ist das Maximum aller Druckverluste der angesch
 > Druckverlust in den Rohrleitungen <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [kg/s^2*m = bar]
 
 > Volumenstrom vs [m^3/s]
+
+## in einem Knoten maximal benötigte Pumpleistung
+entspricht der maximal benötigten Pumpleistung in allen Rohren.
+
+<img src="https://latex.codecogs.com/svg.image?Q_{Knoten}&space;=&space;(l_{Druck}&space;&plus;&space;l_{Knoten})&space;*&space;100.000&space;*&space;vs*&space;1.000" title="Q_{Knoten} = (l_{Druck} + l_{Knoten}) * 100.000 * vs * 1000" />
+[kW]
+
+> Druckverlust im Rohr <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [pascal]
+
+> am Knoten angeschlossener maximaler Druckverlust <img src="https://latex.codecogs.com/svg.image?l_{Knoten}" title="l_{Knoten}" /> [pascal]
+
+> Volumenstrom vs [m^3/s]
+
 
 ## Allokierte Temperatur T_all
 <img src="https://latex.codecogs.com/svg.image?\dpi{110}&space;T_{all}&space;=&space;\frac{T_D&space;&plus;&space;0,5&space;T_{D-1}&space;&plus;&space;0,25&space;T_{D-2}&space;&plus;&space;0,125&space;T_{D-3}}{1&space;&plus;&space;0,5&space;&plus;&space;0,25&space;&plus;&space;0,125}" title="T_{all} = \frac{T_D + 0,5 T_{D-1} + 0,25 T_{D-2} + 0,125 T_{D-3}}{1 + 0,5 + 0,25 + 0,125}" height="80"/>  [C]
