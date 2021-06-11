@@ -10,4 +10,7 @@ m = Q / (c* (t_in- t_out)) [kg/s]
 
 > Endtemperatur t_out [K]
 
+## Allokierte Temperatur T_D
+T_D = (T_D-1 + 0,5T_D-2 + 0,125T_D-3) / (1 + 0,5 + 0,25 + 0,125) [C]
+> mit T_D-i als Tagesmittelwert von vor i Tagen [C]
 
