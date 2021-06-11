@@ -46,6 +46,19 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 
 > Rohrinnendurchmesser [mm]
 
+## Druckverluste in einem Knoten 
+Der Druckverlust an einem Knoten ist das Maximum aller Druckverluste der angeschlossenen Rohre. Sollte kein Rohr angeschlossen sein, ist der Druckverlust 0.
+[kg/s^2*m = bar]
+
+## benötigte Pumpleistung Q_pump
+<img src="https://latex.codecogs.com/svg.image?Q_{Pump}&space;=&space;l_{Druck}&space;*&space;vs&space;*&space;100.000" title="Q_{Pump} = l_{Druck} * vs * 100.000" />
+<img src="https://latex.codecogs.com/svg.image?Q_{Pump}&space;=&space;l_{Druck}&space;*&space;vs&space;*&space;1000" title="Q_{Pump} = l_{Druck} * vs * 1000" />
+[kW]
+
+> Druckverlust in den Rohrleitungen <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [kg/s^2*m = bar]
+
+> Volumenstrom vs [m^3/s]
+
 ## Allokierte Temperatur T_all
 <img src="https://latex.codecogs.com/svg.image?\dpi{110}&space;T_{all}&space;=&space;\frac{T_D&space;&plus;&space;0,5&space;T_{D-1}&space;&plus;&space;0,25&space;T_{D-2}&space;&plus;&space;0,125&space;T_{D-3}}{1&space;&plus;&space;0,5&space;&plus;&space;0,25&space;&plus;&space;0,125}" title="T_{all} = \frac{T_D + 0,5 T_{D-1} + 0,25 T_{D-2} + 0,125 T_{D-3}}{1 + 0,5 + 0,25 + 0,125}" height="80"/>  [C]
 
