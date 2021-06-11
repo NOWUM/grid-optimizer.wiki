@@ -28,8 +28,6 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 > Rohrinnendurchmesser d [mm]
 
 ## Durckverluste in Rohrleitung
-<img src="https://latex.codecogs.com/svg.image?l_{Druck}&space;=&space;\frac{\frac{\lambda&space;*s*&space;p*&space;&space;sv^2}{2d}}{100.000}" title="l_{Druck} = \frac{\frac{\lambda *s* p* sv^2}{2d}}{100.000}" />
-
 <img src="https://latex.codecogs.com/svg.image?l_{Druck}&space;=&space;\frac{\frac{\lambda&space;*s*&space;p*&space;sv^2}{2d*1.000}}{100.000}" title="l_{Druck} = \frac{\frac{\lambda *s* p* sv^2}{2d*1.000}}{100.000}" />
 [pascal]
 
