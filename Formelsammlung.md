@@ -47,7 +47,7 @@ Der Druckverlust an einem Knoten ist das Maximum aller Druckverluste der angesch
 
 ## benötigte Pumpleistung Q_pump
 <img src="https://latex.codecogs.com/svg.image?Q_{Pump}&space;=&space;l_{Druck}&space;*&space;100.000*&space;vs" title="Q_{Pump} = l_{Druck} * 100.000 * vs" />
-[kW]
+[W]
 
 > Druckverlust in den Rohrleitungen <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [pascal]
 
@@ -56,7 +56,7 @@ Der Druckverlust an einem Knoten ist das Maximum aller Druckverluste der angesch
 ## in einem Knoten maximal benötigte Pumpleistung
 entspricht der maximal benötigten Pumpleistung in allen Rohren.
 
-<img src="https://latex.codecogs.com/svg.image?Q_{Knoten}&space;=&space;(l_{Druck}&space;&plus;&space;l_{Knoten})&space;*&space;100.000&space;*&space;vs*&space;1.000" title="Q_{Knoten} = (l_{Druck} + l_{Knoten}) * 100.000 * vs * 1000" />
+<img src="https://latex.codecogs.com/svg.image?Q_{Knoten}&space;=&space;(l_{Druck}&space;&plus;&space;l_{Knoten})&space;*&space;100.000&space;*&space;vs" title="Q_{Knoten} = (l_{Druck} + l_{Knoten}) * 100.000 * vs" />
 [kW]
 
 > Druckverlust im Rohr <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [pascal]
