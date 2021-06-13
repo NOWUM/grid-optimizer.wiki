@@ -29,7 +29,7 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 
 ## Durckverluste in Rohrleitung
 <img src="https://latex.codecogs.com/svg.image?l_{Druck}&space;=&space;\frac{\frac{\lambda&space;*s*&space;p*&space;sv^2}{2d}}{100.000}" title="l_{Druck} = \frac{\frac{\lambda *s* p* sv^2}{2d}}{100.000}" />
-[pascal]
+[Bar]
 
 > Rohrwiderstandsbeiwert <img src="https://latex.codecogs.com/svg.image?\lambda&space;" title="\lambda " /> = 0,15 
 
@@ -43,13 +43,13 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 
 ## Druckverluste in einem Knoten <img src="https://latex.codecogs.com/svg.image?l_{Knoten}" title="l_{Knoten}" />
 Der Druckverlust an einem Knoten ist das Maximum aller Druckverluste der angeschlossenen Rohre. Sollte kein Rohr angeschlossen sein, ist der Druckverlust 0.
-[pascal]
+[Bar]
 
 ## benötigte Pumpleistung Q_pump
 <img src="https://latex.codecogs.com/svg.image?Q_{Pump}&space;=&space;l_{Druck}&space;*&space;100.000*&space;vs" title="Q_{Pump} = l_{Druck} * 100.000 * vs" />
 [W]
 
-> Druckverlust in den Rohrleitungen <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [pascal]
+> Druckverlust in den Rohrleitungen <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [Bar]
 
 > Volumenstrom vs [m^3/s]
 
@@ -59,9 +59,9 @@ entspricht der maximal benötigten Pumpleistung in allen Rohren.
 <img src="https://latex.codecogs.com/svg.image?Q_{Knoten}&space;=&space;(l_{Druck}&space;&plus;&space;l_{Knoten})&space;*&space;100.000&space;*&space;vs" title="Q_{Knoten} = (l_{Druck} + l_{Knoten}) * 100.000 * vs" />
 [W]
 
-> Druckverlust im Rohr <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [pascal]
+> Druckverlust im Rohr <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [Bar]
 
-> am Knoten angeschlossener maximaler Druckverlust <img src="https://latex.codecogs.com/svg.image?l_{Knoten}" title="l_{Knoten}" /> [pascal]
+> am Knoten angeschlossener maximaler Druckverlust <img src="https://latex.codecogs.com/svg.image?l_{Knoten}" title="l_{Knoten}" /> [Bar]
 
 > Volumenstrom vs [m^3/s]
 
