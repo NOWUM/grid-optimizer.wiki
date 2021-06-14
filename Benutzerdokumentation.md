@@ -4,14 +4,15 @@ Alternativ kannst du diesen bei dir auf deinem Computer ausführen. Eine genaue 
 # Beschreibung der Funktionen
 
 ## Meta Daten
-Im Reiter `Meta Daten` können diese (z.B. Isolationsdicke, verschiedene Kosten, Temperaturzeitreihe und viele weitere) spezifiziert werden.
-
-Hinweis: Diese Daten müssen ausgefüllt werden, bevor das Netz im Reiter `Editor` modelliert werden kann. Hintergrund ist, dass die einige Metadaten wie die Außentemperaturen zur Ermittlung/Validierung im Netz benötigt werden. (Dies kann sich in Zukunft nochmal ändern.)
+Im Reiter `Meta Daten` können diverse Parameter (z.B. Temperaturzeitreihe, verschiedene Kosten für Optimierung, Rohrtypen, ...) spezifiziert werden. 
+Alle Parameter sind bereits mit validen Werten vorbelegt, sodass direkt mit der Modellierung des Netzes begonnen werden kann.
 
 ## Netz abbilden
-Im Reiter `Editor` kann das Netz abgebildet werden. Es kann direkt mit der Modellierung eines neuen Netzes begonnen werden. 
+Im Reiter `Editor` kann das Netz abgebildet werden. Es können verschiedene Netzpunkte, wie Einspeisepunkt, Knotenpunkt und Entnahmestelle, erstellt und anschließend Rohrleitungen zwischen diesen eingezeichnet werden. 
 
-Alternativ kann ein bereits modelliertes und als `.json` Datei gespeichertes Netz per Drag & Drop oder den Button `Wolke ↑` geladen werden. Die bereits begonnene Modellierung/Optimierung kann so fortgeführt werden.
+_Hinweis: Damit der Reiter `Editor` geöffnet werden kann, muss zuvor eine valide Temperaturzeitreihe in dem Reiter `Meta Daten` angegeben werden._
+
+Alternativ zur Erstellung eines neuen Netzes kann ein bereits modelliertes und als `.json` Datei gespeichertes Netz per Drag & Drop oder den Button `Wolke ↑` geladen werden. Die bereits begonnene Modellierung/Optimierung kann so fortgeführt werden.
 
 Links am Rand gibt es 3 Arten an Netzpunkten einfügen:
 - Mit einem Input kann dem Netz eine Erzeugungsanlage mit einem Namen, einer Vorlauf- und einer Rücklauftemperatur hinzugefügt werden. Die Erzeuger sind im Netz grün dargestellt.
@@ -26,3 +27,9 @@ Jederzeit kann der aktuelle Stand des erzeugten Netzes über den Button `Wolke �
 
 ## Max Massenstrom
 Nachdem das Netz im Reiter `Editor` modelliert wurde, kann mit dem Knopf `Massenstrom bestimmen` (unten rechts im Reiter `Editor`) der Massenstrom im Netz bestimmt werden. Im Reiter `Max Massenstrom` wird dann die Außentemperatur, Vorlauf/Rücklauf Temperaturen, Wärmebedarf sowie der daraus resultierende Massenstrom pro Stunde im Jahr angezeigt.
+
+## Optimierung
+Nachdem das Netz im Reiter `Editor` modelliert wurde, kann mit dem Knopf `Optimiere Netz` die Netzoptimierung durchgeführt werden. Hierbei werden die Informationen aus dem Reiter `Meta Data` und das modellierte Netz genommen und die Rohrdurchmesser hinsichtlich der Kosten optimiert.
+Die verwendeten Formeln sind in der [Formelsammlung](https://github.com/fhac-ewi/grid-optimizer/wiki/Formelsammlung) beschrieben.
+
+Das Ergebnis der Optimierung wird direkt im Reiter `Editor` dargestellt. An jeder Rohrleitung wird der optimale Durchmesser angezeigt und in dem Kasten auf der rechten Seite sind die Gesamtkosten zu sehen.
