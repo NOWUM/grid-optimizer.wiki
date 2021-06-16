@@ -17,7 +17,7 @@ Alternativ zur Erstellung eines neuen Netzes kann ein bereits modelliertes und a
 Links am Rand gibt es 3 Arten an Netzpunkten einfügen:
 - Mit einem Input kann dem Netz eine Erzeugungsanlage mit einem Namen, einer Vorlauf- und einer Rücklauftemperatur hinzugefügt werden. Die Erzeuger sind im Netz grün dargestellt.
 - Ein Intermediate ist ein Knoten- bzw. Streckenpunkt im Netz, der nur einen Namen hat. Diese werden im Netz gelb dargestellt.
-- Die letzte Art ist ein Output, der einen Kunden mit einem Namen, einem Wärmebedarf, Druckverlust und einem Profil abbildet. Im Netz sind diese rot.
+- Die letzte Art ist ein Output, der einen Kunden mit einem Namen, einem Wärmebedarf, Druckverlust und einem Profil abbildet. Im Netz sind diese rot dargestellt. Ein zusätzlicher Parameter Replikas/Anzahl Häuser ermöglicht es einen Output Node stellvertretend für n Entnahmestellen anzulegen. Sowohl diese Entnamestelle als auch das Rohr, welches zu der Entnahmestelle führt, wird entsprechend oft dupliziert.
 
 Die Elemente können auf dem Brett nach belieben angeordnet werden. Dazu muss das Element mit der Maus gepackt und verschoben werden. Die Parameter je Netzpunkt können durch einen Doppelklick auf das jeweilige Element geändert werden. 
 
