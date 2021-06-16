@@ -65,6 +65,29 @@ entspricht der maximal benötigten Pumpleistung in allen Rohren.
 
 > Volumenstrom vs [m^3/s]
 
+## Wärmeverlust im Rohr
+<img src="https://latex.codecogs.com/svg.image?Q_v&space;=&space;\frac{4\pi&space;l&space;(\frac{flow_{in}-flow_{out}}{2}&space;-T_{ground})}{\frac{1}{\lambda&space;_{pipe}}ln(\frac{r_{out}}{r_{in}})&space;&plus;&space;\frac{1}{\lambda&space;_{ground}}&space;ln(\frac{4(r_{out}&space;&plus;&space;h_{ue})}{r_{out}})&plus;&space;\frac{1}{\lambda&space;_{ground}}ln(((\frac{2(r_{out}&plus;h_{ue})}{a&space;&plus;&space;2r_{out}})^2)&plus;1)^{0,5})}" title="Q_v = \frac{4\pi l (\frac{flow_{in}-flow_{out}}{2} -T_{ground})}{\frac{1}{\lambda _{pipe}}ln(\frac{r_{out}}{r_{in}}) + \frac{1}{\lambda _{ground}} ln(\frac{4(r_{out} + h_{ue})}{r_{out}})+ \frac{1}{\lambda _{ground}}ln(((\frac{2(r_{out}+h_{ue})}{a + 2r_{out}})^2)+1)^{0,5})}" /> 
+[W]
+
+> Länge der Leitung l [m]
+
+> Vorlauftemperatur <img src="https://latex.codecogs.com/svg.image?flow_{in}" title="flow_{in}" /> [°C]
+
+> Rücklauftemperatur <img src="https://latex.codecogs.com/svg.image?flow_{out}" title="flow_{out}" /> [°C]
+
+> Bodentemperatur <img src="https://latex.codecogs.com/svg.image?T_{ground}" title="T_{ground}" /> [°C]
+
+> Innenradius des Rohrs <img src="https://latex.codecogs.com/svg.image?r_{in}&space;=&space;0,5&space;d" title="r_{in} = 0,5 d" /> [m] mit Durchmesser d des Rohrs
+
+> Außenradius des Rohrs <img src="https://latex.codecogs.com/svg.image?r_{out}&space;=&space;r_{in}&space;+&space;Dicke&space;der&space;Isolierung" title="r_{out} = r_{in} + Dicke der Isolierung" /> [m] 
+
+> Wärmeleitfähigkeit des Dämmmaterials <img src="https://latex.codecogs.com/svg.image?\lambda&space;_{pipe}&space;=&space;0,03" title="\lambda _{pipe} = 0,03" /> [W/(m*K)]
+
+> Wärmeleitfähigkeit des Bodens <img src="https://latex.codecogs.com/svg.image?\lambda&space;_{ground}&space;=&space;1,2" title="\lambda _{ground} = 1,2" /> [W/(m*K)]
+
+> mittlere Überdeckungshöhe der vergrabenen Rohrleitung <img src="https://latex.codecogs.com/svg.image?h_{ue}" title="h_{ue}" /> [m] 
+
+> Abstand zwischen der Vorlauf- und Rücklaufleitung a [m] 
 
 ## Allokierte Temperatur T_all
 <img src="https://latex.codecogs.com/svg.image?\dpi{110}&space;T_{all}&space;=&space;\frac{T_D&space;&plus;&space;0,5&space;T_{D-1}&space;&plus;&space;0,25&space;T_{D-2}&space;&plus;&space;0,125&space;T_{D-3}}{1&space;&plus;&space;0,5&space;&plus;&space;0,25&space;&plus;&space;0,125}" title="T_{all} = \frac{T_D + 0,5 T_{D-1} + 0,25 T_{D-2} + 0,125 T_{D-3}}{1 + 0,5 + 0,25 + 0,125}" height="80"/>  [C]
