@@ -90,7 +90,9 @@ entspricht der maximal benötigten Pumpleistung in allen Rohren.
 > Abstand zwischen der Vorlauf- und Rücklaufleitung a [m] 
 
 ## Allokierte Temperatur T_all
-<img src="https://latex.codecogs.com/svg.image?\dpi{110}&space;T_{all}&space;=&space;\frac{T_D&space;&plus;&space;0,5&space;T_{D-1}&space;&plus;&space;0,25&space;T_{D-2}&space;&plus;&space;0,125&space;T_{D-3}}{1&space;&plus;&space;0,5&space;&plus;&space;0,25&space;&plus;&space;0,125}" title="T_{all} = \frac{T_D + 0,5 T_{D-1} + 0,25 T_{D-2} + 0,125 T_{D-3}}{1 + 0,5 + 0,25 + 0,125}" height="80"/>  [C]
+<img src="https://latex.codecogs.com/svg.image?\dpi{110}&space;T_{all}&space;=&space;\frac{T_D&space;&plus;&space;0,5&space;T_{D-1}&space;&plus;&space;0,25&space;T_{D-2}&space;&plus;&space;0,125&space;T_{D-3}}{1&space;&plus;&space;0,5&space;&plus;&space;0,25&space;&plus;&space;0,125}" title="T_{all} = \frac{T_D + 0,5 T_{D-1} + 0,25 T_{D-2} + 0,125 T_{D-3}}{1 + 0,5 + 0,25 + 0,125}" height="60"/>  [C]
 
 > mit <img src="https://latex.codecogs.com/svg.image?\dpi{110}&space;T_{D-i}&space;" title="T_{D-i} " height="14" /> als Tagesmittelwert von vor i Tagen [C]
+
+# Kostenfunktionen
 
