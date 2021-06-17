@@ -98,6 +98,14 @@ entspricht der maximal benötigten Pumpleistung in allen Rohren.
 ## Annuitätenfaktor
 <img src="https://latex.codecogs.com/svg.image?ann&space;=&space;(\frac{1&plus;wacc}{100})^{ld}&space;*&space;\frac{\frac{wacc}{100}}{(\frac{1&plus;wacc}{100})^{ld}-1}" title="ann = (\frac{1+wacc}{100})^{ld} * \frac{\frac{wacc}{100}}{(\frac{1+wacc}{100})^{ld}-1}" /> 
 
-> Lebensdauer des Netzes/Erzeugungsanlage [a]
+> Lebensdauer des Netzes/Erzeugungsanlage ld [a]
 
 > Weighted Average Cost of Capital (durchschnittliche Kapitalkosten) wacc
+
+## gesamte Netzinvestitionskosten
+<img src="https://latex.codecogs.com/svg.image?k_{netz,inv}&space;=&space;\sum&space;p_r&space;l" title="k_{netz,inv} = \sum p_r l" />
+[€]
+
+> Rohrkosten <img src="https://latex.codecogs.com/svg.image?p_r" title="p_r" /> [€/m]
+
+> Länge der Rohrleitung l [m]
