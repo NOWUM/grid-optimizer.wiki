@@ -95,4 +95,9 @@ entspricht der maximal benötigten Pumpleistung in allen Rohren.
 > mit <img src="https://latex.codecogs.com/svg.image?\dpi{110}&space;T_{D-i}&space;" title="T_{D-i} " height="14" /> als Tagesmittelwert von vor i Tagen [C]
 
 # Kostenfunktionen
+## Annuitätenfaktor
+<img src="https://latex.codecogs.com/svg.image?ann&space;=&space;(\frac{1&plus;wacc}{100})^{ld}&space;*&space;\frac{\frac{wacc}{100}}{(\frac{1&plus;wacc}{100})^{ld}-1}" title="ann = (\frac{1+wacc}{100})^{ld} * \frac{\frac{wacc}{100}}{(\frac{1+wacc}{100})^{ld}-1}" /> 
 
+> Lebensdauer des Netzes/Erzeugungsanlage [a]
+
+> Weighted Average Cost of Capital (durchschnittliche Kapitalkosten) wacc
