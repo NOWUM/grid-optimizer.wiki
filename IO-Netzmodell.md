@@ -1,7 +1,9 @@
-Der folgende ist ein erster Aufschlag bezüglich des Thema Optimierung Netzdurchmesser. 
+Der folgende Text ist ein erster Aufschlag bezüglich des Thema Optimierung Netzdurchmesser. 
 Thema Optimierung Netztopologie und Erzeugerdimensionierung sind darin noch nicht adressiert.
 
 _**Anmerkung**: Die einzelnen Punkte werden sukzessive durch die Marker ❌, ⌛, ✔️ gekennzeichnet. Dies zeigt den jeweiligen Fortschritt an. Zusätzliche Kommentare zu den einzelnen Punkten sind hinter dem jeweiligen Marker in kursiver Schrift angegeben._
+
+Anhand der offenen [Issues](https://github.com/fhac-ewi/grid-optimizer/issues?q=is%3Aissue+is%3Aopen+-label%3Awontfix) kann der Fortschritt des Projekts überwacht werden.
 
 ## Input
 - Abbilden diverser Netztopologien (Strahlennetz) ✔️
