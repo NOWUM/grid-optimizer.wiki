@@ -74,7 +74,7 @@ hydraulisch rau
 
 > Rohrinnendurchmesser d [m]
 
-> Rohrrauheit r [m oder mm]
+> Rohrrauheit k [m oder mm]
 
 ## Druckverluste in einem Knoten <img src="https://latex.codecogs.com/svg.image?l_{Knoten}" title="l_{Knoten}" />
 Der Druckverlust an einem Knoten ist das Maximum aller Druckverluste der angeschlossenen Rohre. Sollte kein Rohr angeschlossen sein, ist der Druckverlust 0.
