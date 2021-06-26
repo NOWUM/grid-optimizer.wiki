@@ -8,9 +8,9 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 
 > spezifische Wärmekapazität c = 4,187 [kJ/kgK]
 
-> Vorlauftemperatur <img src="https://latex.codecogs.com/svg.image?t_{in}" title="t_{in}" height="14" /> [K]
+> Vorlauftemperatur <img src="https://latex.codecogs.com/svg.image?t_{in}" title="t_{in}" height="14" /> [°C]
 
-> Rücklauftemperatur <img src="https://latex.codecogs.com/svg.image?t_{out}" title="t_{out}" height="14" /> [K]
+> Rücklauftemperatur <img src="https://latex.codecogs.com/svg.image?t_{out}" title="t_{out}" height="14" /> [°C]
 
 ## Volumenstrom vs
 <img src="https://latex.codecogs.com/svg.image?vs&space;=&space;\frac{m}{p}" title="vs = \frac{m}{p}" /> [m^3/s]
