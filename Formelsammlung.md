@@ -57,11 +57,24 @@ laminare Strömung
 
 <img src="https://latex.codecogs.com/svg.image?&space;(re&space;\leqslant&space;2320):&space;\lambda&space;=&space;\frac{64}{re}" title=" (re \leqslant 2320): \lambda = \frac{64}{re}" />
 
-hydraulisch glatt (2320 < re <= <img src="https://latex.codecogs.com/svg.image?\leq&space;\frac{d}{k}&space;*&space;log_{10}(0,1*\frac{d}{k})&space;" title="\leq \frac{d}{k} * log_{10}(0,1*\frac{d}{k}) " />): <img src="https://latex.codecogs.com/svg.image?\lambda&space;=&space;\frac{0,309}{log_{10}(3,715*&space;\frac{d}{k})}" title="\lambda = \frac{0,309}{log_{10}(3,715* \frac{d}{k})}" />
+hydraulisch glatt 
 
-> Strömungsgeschwindigkeit sv [m/s]
+<img src="https://latex.codecogs.com/svg.image?(2320&space;<&space;re&space;\leq&space;\frac{d}{k}&space;*&space;log_{10}(0,1*\frac{d}{k})&space;):&space;\lambda&space;=&space;\frac{0,309}{log_{10}(\frac{re}{7})^2}" title="(2320 < re \leq \frac{d}{k} * log_{10}(0,1*\frac{d}{k}) ): \lambda = \frac{0,309}{log_{10}(\frac{re}{7})^2}" />
 
+Übergangsbereich
 
+<img src="https://latex.codecogs.com/svg.image?(\frac{d}{k}&space;*&space;log_{10}(0,1*\frac{d}{k})&space;<&space;re&space;\leqslant&space;400*\frac{d}{k}*log_{10}(3,715*\frac{d}{k})):&space;\lambda&space;=&space;\frac{0,25}{log_{10}(\frac{15}{re}&space;&plus;&space;\frac{k}{(3,715*d)})^2}" title="(\frac{d}{k} * log_{10}(0,1*\frac{d}{k}) < re \leqslant 400*\frac{d}{k}*log_{10}(3,715*\frac{d}{k})): \lambda = \frac{0,25}{log_{10}(\frac{15}{re} + \frac{k}{(3,715*d)})^2}" />
+
+hydraulisch rau
+
+<img src="https://latex.codecogs.com/svg.image?(400*\frac{d}{k}*log_{10}(3,715*\frac{d}{k})&space;<&space;re):&space;\lambda&space;=&space;\frac{0,25}{log_{10}(3,715*&space;\frac{d}{k})^2}" title="(400*\frac{d}{k}*log_{10}(3,715*\frac{d}{k}) < re): \lambda = \frac{0,25}{log_{10}(3,715* \frac{d}{k})^2}" />
+[einheitenlos]
+
+> Reynoldszahl re [einheitenlos]
+
+> Rohrinnendurchmesser d [m]
+
+> Rohrrauheit r [m oder mm]
 
 ## Druckverluste in einem Knoten <img src="https://latex.codecogs.com/svg.image?l_{Knoten}" title="l_{Knoten}" />
 Der Druckverlust an einem Knoten ist das Maximum aller Druckverluste der angeschlossenen Rohre. Sollte kein Rohr angeschlossen sein, ist der Druckverlust 0.
