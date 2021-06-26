@@ -54,6 +54,7 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 Aus der Reynoldszahl und einigen anderen Parametern kann der Rohrwiderstandsbeiwert bestimmt werden.
 
 laminare Strömung (re <= 2320): <img src="https://latex.codecogs.com/svg.image?\lambda&space;=&space;\frac{64}{re}" title="\lambda = \frac{64}{re}" />
+
 hydraulisch glatt (2320 < re <= <img src="https://latex.codecogs.com/svg.image?\leq&space;\frac{d}{k}&space;*&space;log_{10}(0,1*\frac{d}{k})&space;" title="\leq \frac{d}{k} * log_{10}(0,1*\frac{d}{k}) " />): <img src="https://latex.codecogs.com/svg.image?\lambda&space;=&space;\frac{0,309}{log_{10}(3,715*&space;\frac{d}{k})}" title="\lambda = \frac{0,309}{log_{10}(3,715* \frac{d}{k})}" />
 
 > Strömungsgeschwindigkeit sv [m/s]
