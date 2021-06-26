@@ -20,12 +20,12 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 > Dichte des Mediums (hier Wasser) p = 997 [kg/m^3]
 
 ## Strömungsgeschwindigkeit sv
-<img src="https://latex.codecogs.com/svg.image?sv&space;=&space;\frac{vs}{(\frac{d}{2})^2&space;*&space;\pi}" title="sv = \frac{vs}{(\frac{d}{2})^2 * \pi}" />
+<img src="https://latex.codecogs.com/svg.image?sv&space;=&space;\frac{vs}{(d^2*\frac{\pi}{4})}" title="sv = \frac{vs}{(d^2*\frac{\pi}{4})}" />
 [m/s]
 
 > Volumenstrom vs [m^3/s]
 
-> Rohrinnendurchmesser d [m]
+> Rohrdurchmesser d [m]
 
 ## Durckverluste in Rohrleitung
 <img src="https://latex.codecogs.com/svg.image?l_{Druck}&space;=&space;\frac{\frac{\lambda&space;*s*&space;p*&space;sv^2}{2d}}{100.000}" title="l_{Druck} = \frac{\frac{\lambda *s* p* sv^2}{2d}}{100.000}" />
