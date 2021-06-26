@@ -197,9 +197,20 @@ Anhand von Parametern wird mit der Kostenfunktion, die in den Metadaten der Anwe
 
 ## gesamte Investitionskosten - Annuität
 Für die gesamten Investitionskosten werden die des Netzes und der Pumpe addiert.
+
 <img src="https://latex.codecogs.com/svg.image?k_{ges,&space;inv}&space;=&space;k_{netz,&space;inv}&space;&plus;&space;k_{pump,&space;inv}" title="k_{ges, inv} = k_{netz, ann} + k_{pump, ann}" /> [€]
 
 > Netzinvestitionskosten - Annuität <img src="https://latex.codecogs.com/svg.image?k_{netz,ann}" title="k_{netz,ann}" /> [€]
 
 > Pumpinvestitionskosten - Annuität <img src="https://latex.codecogs.com/svg.image?k_{pump,ann}" title="k_{pump,ann}" /> [€]
 
+## gesamte Operationskosten
+Wie für die gesamten Investitionskosten werden für die Operationskosten, die Operationskosten des Netzes und der Pumpe sowie die Wärmeverlustkosten addiert
+
+<img src="https://latex.codecogs.com/svg.image?k_{ges,&space;oper}&space;=&space;k_{netz,&space;oper}&space;&plus;&space;k_{pump,&space;oper}&space;&plus;&space;k_{qloss}" title="k_{ges, oper} = k_{netz, oper} + k_{pump, oper} + k_{qloss}" />[€]
+
+> Netzoperationskosten <img src="https://latex.codecogs.com/svg.image?k_{netz,oper}" title="k_{netz,oper}" /> [€]
+
+> Pumpoperationskosten <img src="https://latex.codecogs.com/svg.image?k_{pump,oper}" title="k_{pump,oper}" /> [€]
+
+> Wärmeverlustkosten <img src="https://latex.codecogs.com/svg.image?k_{qloss}" title="k_{qloss}" /> [€]
