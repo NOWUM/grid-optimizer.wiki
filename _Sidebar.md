@@ -1,4 +1,4 @@
-###### [Benutzeranleitung](./Benutzerdokumentation)
-###### [Formelsammlung](./Formelsammlung)
-###### [Optimierungsverfahren](./Optimierung)
-###### [Entwicklerdokumentation](./Entwicklerdokumentation)
+1. [Benutzeranleitung](./Benutzerdokumentation)
+2. [Formelsammlung](./Formelsammlung)
+3. [Optimierungsverfahren](./Optimierung)
+4. [Entwicklerdokumentation](./Entwicklerdokumentation)
