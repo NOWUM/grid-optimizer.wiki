@@ -1,4 +1,4 @@
-Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
+Diese Formelsammlung beinhaltet alle Formeln sowie Einheiten, die von dem Programm zur Berechnung verwendet werden. Die Formeln sind zusätzlich im [Programmcode](https://github.com/fhac-ewi/grid-optimizer/blob/main/src/util/MathUtil.kt) dokumentiert.
 
 ## Massenstrom m
 
