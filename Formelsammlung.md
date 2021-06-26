@@ -152,3 +152,25 @@ entspricht der maximal benötigten Pumpleistung in allen Rohren.
 > gesamte Netzinvestitionskosten <img src="https://latex.codecogs.com/svg.image?k_{netz,inv}" title="k_{netz,inv}" /> [€]
 
 > Annuitätsfaktor des Netzes <img src="https://latex.codecogs.com/svg.image?ann_{netz}" title="ann_{netz}" /> (wird mit der Lebensdauer des Netzes über eine folgende Formel bestimmt)
+
+## Operationskosten des Netzes
+Anhand eines Parameters wird mit der Kostenfunktion, die in den Metadaten der Anwendung angegeben wird, die Operationskosten bestimmt.
+<img src="https://latex.codecogs.com/svg.image?k_{netz,&space;oper}&space;=&space;kostenfunktion(k_{netz,&space;inv})" title="k_{netz, oper} = kostenfunktion(k_{netz, inv})" />
+
+> gesamte Netzinvestitionskosten <img src="https://latex.codecogs.com/svg.image?k_{netz,inv}" title="k_{netz,inv}" /> [€]
+
+## gesamte Pumpinvestitionskosten
+<img src="https://latex.codecogs.com/svg.image?k_{pump,&space;inv}&space;=&space;kostenfunktion(\frac{Q_{max}}{1.000*eff_{hydr}*eff_{el}})" title="k_{pump, inv} = kostenfunktion(\frac{Q_{max}}{1.000*eff_{hydr}*eff_{el}})" />
+[€]
+
+> maximal benötigte Pumpleistung <img src="https://latex.codecogs.com/svg.image?Q_{max}" title="Q_{max}" /> [W]
+
+## Pumpinvestitionskosten - Annuität
+<img src="https://latex.codecogs.com/svg.image?k_{netz,&space;ann}&space;=&space;k_{netz,inv}&space;*&space;ann_{netz}" title="k_{netz, ann} = k_{netz,inv} * ann_{netz}" /> [€]
+
+> gesamte Netzinvestitionskosten <img src="https://latex.codecogs.com/svg.image?k_{netz,inv}" title="k_{netz,inv}" /> [€]
+
+> Annuitätsfaktor des Netzes <img src="https://latex.codecogs.com/svg.image?ann_{netz}" title="ann_{netz}" /> (wird mit der Lebensdauer des Netzes über eine folgende Formel bestimmt)
+
+## Operationskosten des Netzes
+TODO
