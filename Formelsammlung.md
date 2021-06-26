@@ -1,31 +1,47 @@
 Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 
 ## Massenstrom m
+
 <img src="https://latex.codecogs.com/svg.image?m&space;=&space;\frac{\frac{Q}{1000}}{c*&space;(t_{in}&space;-&space;t_{out})}" title="m = \frac{\frac{Q}{1000}}{c* (t_{in} - t_{out})}" />
-[kg/s]
 
-> benötigte Wärmeenergie Q [Wh]
+&nbsp;
 
-> spezifische Wärmekapazität c = 4,187 [kJ/kgK]
+| Zeichen       | Einheit       | Bezeichnung | Standardwert |
+| ------------- | ------------- | ----------- | ------------ |
+| <img src="https://latex.codecogs.com/svg.image?Q" height="15" /> | <img src="https://latex.codecogs.com/svg.image?Wh" height="10" /> | Benötigte Wärmeenergie | - |
+| <img src="https://latex.codecogs.com/svg.image?c" height="14" /> | <img src="https://latex.codecogs.com/svg.image?\frac{kJ}{kg K}" height="30" /> | spezifische Wärmekapazität | 4,187 |
+| <img src="https://latex.codecogs.com/svg.image?t_{in}" height="14" /> | °C | Vorlauftemperatur | - |
+| <img src="https://latex.codecogs.com/svg.image?t_{out}" height="14" /> | °C | Rücklauftemperatur | - |
+| <img src="https://latex.codecogs.com/svg.image?m" height="14" /> | <img src="https://latex.codecogs.com/svg.image?\frac{kg}{s}" height="30" /> | **Massenstrom** | - |
 
-> Vorlauftemperatur <img src="https://latex.codecogs.com/svg.image?t_{in}" title="t_{in}" height="14" /> [°C]
-
-> Rücklauftemperatur <img src="https://latex.codecogs.com/svg.image?t_{out}" title="t_{out}" height="14" /> [°C]
+Quelle: _Planungshandbuch, Seite 12_
 
 ## Volumenstrom vs
-<img src="https://latex.codecogs.com/svg.image?vs&space;=&space;\frac{m}{p}" title="vs = \frac{m}{p}" /> [m^3/s]
+<img src="https://latex.codecogs.com/svg.image?vs&space;=&space;\frac{m}{p}" title="vs = \frac{m}{p}" /> 
 
-> Massenstrom m [kg/s]
+&nbsp;
 
-> Dichte des Mediums (hier Wasser) p = 997 [kg/m^3]
+| Zeichen       | Einheit       | Bezeichnung | Standardwert |
+| ------------- | ------------- | ----------- | ------------ |
+| <img src="https://latex.codecogs.com/svg.image?m" height="14" /> | <img src="https://latex.codecogs.com/svg.image?\frac{kg}{s}" height="30" /> | Massenstrom | - |
+| <img src="https://latex.codecogs.com/svg.image?p" height="14" /> | <img src="https://latex.codecogs.com/svg.image?\frac{kg}{m^3}" height="30" /> | Dichte des Mediums (Wasser) | 997 |
+| <img src="https://latex.codecogs.com/svg.image?vs" height="14" /> | <img src="https://latex.codecogs.com/svg.image?\frac{m^3}{s}" height="30" /> | **Volumenstrom** | - |
+
+Quelle: _Planungshandbuch, Seite 12_
 
 ## Strömungsgeschwindigkeit sv
 <img src="https://latex.codecogs.com/svg.image?sv&space;=&space;\frac{vs}{(d^2*\frac{\pi}{4})}" title="sv = \frac{vs}{(d^2*\frac{\pi}{4})}" />
-[m/s]
 
-> Volumenstrom vs [m^3/s]
 
-> Rohrdurchmesser d [m]
+&nbsp;
+
+| Zeichen       | Einheit       | Bezeichnung | Standardwert |
+| ------------- | ------------- | ----------- | ------------ |
+| <img src="https://latex.codecogs.com/svg.image?vs" height="14" /> | <img src="https://latex.codecogs.com/svg.image?\frac{m^3}{s}" height="30" /> | Volumenstrom | - |
+| <img src="https://latex.codecogs.com/svg.image?d" height="14" /> | <img src="https://latex.codecogs.com/svg.image?m" height="10" /> | Rohrdurchmesser| - |
+| <img src="https://latex.codecogs.com/svg.image?sv" height="14" /> | <img src="https://latex.codecogs.com/svg.image?\frac{m}{s}" height="30" /> | **Strömungsgeschwindigkeit** | - |
+
+Quelle: _Planungshandbuch, ???_
 
 ## Druckverluste in einer Rohrleitung
 <img src="https://latex.codecogs.com/svg.image?l_{Druck}&space;=&space;\lambda&space;*&space;\frac{l}{d}&space;*&space;\frac{p}{2}&space;*&space;\frac{vs^2}{100.000}" title="l_{Druck} = \lambda * \frac{l}{d} * \frac{p}{2} * \frac{vs^2}{100.000}" />
