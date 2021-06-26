@@ -27,19 +27,19 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 
 > Rohrdurchmesser d [m]
 
-## Durckverluste in Rohrleitung
-<img src="https://latex.codecogs.com/svg.image?l_{Druck}&space;=&space;\frac{\frac{\lambda&space;*s*&space;p*&space;sv^2}{2d}}{100.000}" title="l_{Druck} = \frac{\frac{\lambda *s* p* sv^2}{2d}}{100.000}" />
+## Durckverluste in einer Rohrleitung
+<img src="https://latex.codecogs.com/svg.image?l_{Druck}&space;=&space;\lambda&space;*&space;\frac{l}{d}&space;*&space;\frac{p}{2}&space;*&space;\frac{vs^2}{100.000}" title="l_{Druck} = \lambda * \frac{l}{d} * \frac{p}{2} * \frac{vs^2}{100.000}" />
 [Bar]
 
-> Rohrwiderstandsbeiwert <img src="https://latex.codecogs.com/svg.image?\lambda&space;" title="\lambda " /> = 0,15 
+> Rohrwiderstandsbeiwert <img src="https://latex.codecogs.com/svg.image?\lambda&space;" title="\lambda " /> (wird in einer folgenden Formel berechnet)
 
-> Länge der Leitung s [m]
+> Länge der Leitung l [m]
 
-> Dichte von Wasser p = 997 [kg/m^3]
+> Dichte des Mediums (hier Wasser) p = 997 [kg/m^3]
 
 > Strömungsgeschwindigkeit sv [m/s]
 
-> Rohrinnendurchmesser [m]
+> Rohrinnendurchmesser d [m]
 
 ## Druckverluste in einem Knoten <img src="https://latex.codecogs.com/svg.image?l_{Knoten}" title="l_{Knoten}" />
 Der Druckverlust an einem Knoten ist das Maximum aller Druckverluste der angeschlossenen Rohre. Sollte kein Rohr angeschlossen sein, ist der Druckverlust 0.
