@@ -195,3 +195,11 @@ Anhand von Parametern wird mit der Kostenfunktion, die in den Metadaten der Anwe
 
 > Wärmeerzeugungskosten <img src="https://latex.codecogs.com/svg.image?k_{erz}" title="k_{erz}" /> [€/bar]
 
+## gesamte Investitionskosten - Annuität
+Für die gesamten Investitionskosten werden die des Netzes und der Pumpe addiert.
+<img src="https://latex.codecogs.com/svg.image?k_{ges,&space;inv}&space;=&space;k_{netz,&space;inv}&space;&plus;&space;k_{pump,&space;inv}" title="k_{ges, inv} = k_{netz, ann} + k_{pump, ann}" /> [€]
+
+> Netzinvestitionskosten - Annuität <img src="https://latex.codecogs.com/svg.image?k_{netz,ann}" title="k_{netz,ann}" /> [€]
+
+> Pumpinvestitionskosten - Annuität <img src="https://latex.codecogs.com/svg.image?k_{pump,ann}" title="k_{pump,ann}" /> [€]
+
