@@ -13,7 +13,7 @@ TODO Beschreibung der Software in ein paar Sätzen
 TODO Wichtige Wiki Seiten verlinken.
 
 ***
-
+TODO Kann das weg?
 # Das Konzept
 Das folgende Konzept beschreibt den ursprünglichen Weg, den dieses Projekt nehmen sollte. Anhand der offenen [Issues](https://github.com/fhac-ewi/grid-optimizer/issues?q=is%3Aissue+is%3Aopen+-label%3Awontfix) kann der Fortschritt des Projekts überwacht werden.
 
