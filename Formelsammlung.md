@@ -17,7 +17,7 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 
 > Massenstrom m [kg/s]
 
-> Dicht von Wasser p = 997 [kg/m^3]
+> Dichte des Mediums (hier Wasser) p = 997 [kg/m^3]
 
 ## Strömungsgeschwindigkeit sv
 <img src="https://latex.codecogs.com/svg.image?sv&space;=&space;\frac{vs}{(\frac{d}{2})^2&space;*&space;\pi}" title="sv = \frac{vs}{(\frac{d}{2})^2 * \pi}" />
