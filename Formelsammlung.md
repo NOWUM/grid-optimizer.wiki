@@ -47,7 +47,7 @@ Der Druckverlust an einem Knoten ist das Maximum aller Druckverluste der angesch
 
 
 ## Wärmeverlust im Rohr
-<img src="https://latex.codecogs.com/svg.image?Q_v&space;=&space;\frac{4\pi&space;l&space;(\frac{flow_{in}-flow_{out}}{2}&space;-T_{ground})}{\frac{1}{\lambda&space;_{pipe}}ln(\frac{r_{out}}{r_{in}})&space;&plus;&space;\frac{1}{\lambda&space;_{ground}}&space;ln(\frac{4(r_{out}&space;&plus;&space;h_{ue})}{r_{out}})&plus;&space;\frac{1}{\lambda&space;_{ground}}ln(((\frac{2(r_{out}&plus;h_{ue})}{a&space;&plus;&space;2r_{out}})^2)&plus;1)^{0,5})}" title="Q_v = \frac{4\pi l (\frac{flow_{in}-flow_{out}}{2} -T_{ground})}{\frac{1}{\lambda _{pipe}}ln(\frac{r_{out}}{r_{in}}) + \frac{1}{\lambda _{ground}} ln(\frac{4(r_{out} + h_{ue})}{r_{out}})+ \frac{1}{\lambda _{ground}}ln(((\frac{2(r_{out}+h_{ue})}{a + 2r_{out}})^2)+1)^{0,5})}" /> 
+<img src="https://latex.codecogs.com/svg.image?Q_v&space;=&space;\frac{4\pi&space;l&space;(\frac{flow_{in}&plus;flow_{out}}{2}&space;-T_{ground})}{\frac{1}{\lambda&space;_{pipe}}ln(\frac{r_{out}}{r_{in}})&space;&plus;&space;\frac{1}{\lambda&space;_{ground}}&space;ln(\frac{4(r_{out}&space;&plus;&space;h_{ue})}{r_{out}})&plus;&space;\frac{1}{\lambda&space;_{ground}}ln(((\frac{2(r_{out}&plus;h_{ue})}{a&space;&plus;&space;2r_{out}})^2)&plus;1)^{0,5})}" title="Q_v = \frac{4\pi l (\frac{flow_{in}+flow_{out}}{2} -T_{ground})}{\frac{1}{\lambda _{pipe}}ln(\frac{r_{out}}{r_{in}}) + \frac{1}{\lambda _{ground}} ln(\frac{4(r_{out} + h_{ue})}{r_{out}})+ \frac{1}{\lambda _{ground}}ln(((\frac{2(r_{out}+h_{ue})}{a + 2r_{out}})^2)+1)^{0,5})}" />
 [W]
 
 > Länge der Leitung l [m]
