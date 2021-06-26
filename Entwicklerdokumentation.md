@@ -25,7 +25,7 @@ Auf dieser Seite sind die Endpunkte der REST API erläutert. Diese werden aktuel
 | Body          | `GridRequest` |  
 | Response      | `MassenstromResponse` |  
 
-## SLP API
+## Loadprofile API
 | Endpunkt      | `/api/profiles/names` | 
 | ------------- |-------------| 
 | Beschreibung  | Gibt die Namen der verfügbaren Standardlastprofile zurück. |
@@ -54,3 +54,11 @@ Auf dieser Seite sind die Endpunkte der REST API erläutert. Diese werden aktuel
 | Methode       | GET | 
 | Body          | - |  
 | Response      | TemperatureTimeSeries | 
+
+## Optimization API
+| Endpunkt      | `/api/optimize` | 
+| ------------- |-------------| 
+| Beschreibung  | Optimiert das Netz und liefert die optimalen Rohrdurchmesser, soviel die wesentlichen Kennzahlen zurück. |
+| Methode       | Post| 
+| Body          | `OptimizationRequest` |  
+| Response      | `OptimizationResponse` | 
