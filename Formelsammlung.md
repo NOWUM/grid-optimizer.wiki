@@ -188,3 +188,10 @@ Anhand von Parametern wird mit der Kostenfunktion, die in den Metadaten der Anwe
 
 > Stromkosten <img src="https://latex.codecogs.com/svg.image?k_{el}" title="k_{el}" /> [€/kWh]
 
+## Wärmeverlustkosten
+<img src="https://latex.codecogs.com/svg.image?k_{qloss}&space;=&space;\frac{Q_v}{1.000}&space;*&space;k_{erz}" title="k_{qloss} = \frac{Q_v}{1.000} * k_{erz}" /> [€]
+
+> Wärmeverlust [bar]
+
+> Wärmeerzeugungskosten <img src="https://latex.codecogs.com/svg.image?;k_{erz}" title="k_{erz}"  [€/bar]
+
