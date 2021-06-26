@@ -191,7 +191,7 @@ Anhand von Parametern wird mit der Kostenfunktion, die in den Metadaten der Anwe
 ## Wärmeverlustkosten
 <img src="https://latex.codecogs.com/svg.image?k_{qloss}&space;=&space;\frac{Q_v}{1.000}&space;*&space;k_{erz}" title="k_{qloss} = \frac{Q_v}{1.000} * k_{erz}" /> [€]
 
-> Wärmeverlust <img src="https://latex.codecogs.com/svg.image?Q_v" title="Q_v" [bar]
+> Wärmeverlust <img src="https://latex.codecogs.com/svg.image?Q_v" title="Q_v" /> [bar]
 
-> Wärmeerzeugungskosten <img src="https://latex.codecogs.com/svg.image?k_{erz}" title="k_{erz}"  [€/bar]
+> Wärmeerzeugungskosten <img src="https://latex.codecogs.com/svg.image?k_{erz}" title="k_{erz}" /> [€/bar]
 
