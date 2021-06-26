@@ -27,7 +27,7 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 
 > Rohrdurchmesser d [m]
 
-## Durckverluste in einer Rohrleitung
+## Druckverluste in einer Rohrleitung
 <img src="https://latex.codecogs.com/svg.image?l_{Druck}&space;=&space;\lambda&space;*&space;\frac{l}{d}&space;*&space;\frac{p}{2}&space;*&space;\frac{vs^2}{100.000}" title="l_{Druck} = \lambda * \frac{l}{d} * \frac{p}{2} * \frac{vs^2}{100.000}" />
 [Bar]
 
@@ -40,6 +40,25 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 > Strömungsgeschwindigkeit sv [m/s]
 
 > Rohrinnendurchmesser d [m]
+
+## Reynoldszahl re
+<img src="https://latex.codecogs.com/svg.image?re&space;=&space;sv&space;*&space;\frac{d}{v}" title="re = sv * \frac{d}{v}" /> [konstant]
+
+> Strömungsgeschwindigkeit sv [m/s]
+
+> Rohrinnendurchmesser d [m]
+
+> Viskosität v [m^2/s]
+
+## Rohrwiderstandsbeiwert <img src="https://latex.codecogs.com/svg.image?\lambda&space;" title="\lambda " />
+Aus der Reynoldszahl und einigen anderen Parametern kann der Rohrwiderstandsbeiwert bestimmt werden.
+
+laminare Strömung (re <= 2320): <img src="https://latex.codecogs.com/svg.image?\lambda&space;=&space;\frac{64}{re}" title="\lambda = \frac{64}{re}" />
+hydraulisch glatt (2320 < re <= <img src="https://latex.codecogs.com/svg.image?\leq&space;\frac{d}{k}&space;*&space;log_{10}(0,1*\frac{d}{k})&space;" title="\leq \frac{d}{k} * log_{10}(0,1*\frac{d}{k}) " />): <img src="https://latex.codecogs.com/svg.image?\lambda&space;=&space;\frac{0,309}{log_{10}(3,715*&space;\frac{d}{k})}" title="\lambda = \frac{0,309}{log_{10}(3,715* \frac{d}{k})}" />
+
+> Strömungsgeschwindigkeit sv [m/s]
+
+
 
 ## Druckverluste in einem Knoten <img src="https://latex.codecogs.com/svg.image?l_{Knoten}" title="l_{Knoten}" />
 Der Druckverlust an einem Knoten ist das Maximum aller Druckverluste der angeschlossenen Rohre. Sollte kein Rohr angeschlossen sein, ist der Druckverlust 0.
