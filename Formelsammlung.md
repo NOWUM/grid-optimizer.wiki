@@ -1,16 +1,16 @@
 Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 
 ## Massenstrom m
-<img src="https://latex.codecogs.com/svg.image?\dpi{110}&space;m&space;=&space;\frac{Q}{c*&space;(t_{in}&space;-&space;t_{out})}" title="m = \frac{Q}{c* (t_{in} - t_{out})}" height="80" />
+<img src="https://latex.codecogs.com/svg.image?m&space;=&space;\frac{\frac{Q}{1000}}{c*&space;(t_{in}&space;-&space;t_{out})}" title="m = \frac{\frac{Q}{1000}}{c* (t_{in} - t_{out})}" />
 [kg/s]
 
-> Wärmebedarf Q [kw]
+> benötigte Wärmeenergie Q [Wh]
 
 > spezifische Wärmekapazität c = 4,187 [kJ/kgK]
 
-> Anfangstemperatur <img src="https://latex.codecogs.com/svg.image?t_{in}" title="t_{in}" height="14" /> [K]
+> Vorlauftemperatur <img src="https://latex.codecogs.com/svg.image?t_{in}" title="t_{in}" height="14" /> [K]
 
-> Endtemperatur <img src="https://latex.codecogs.com/svg.image?t_{out}" title="t_{out}" height="14" /> [K]
+> Rücklauftemperatur <img src="https://latex.codecogs.com/svg.image?t_{out}" title="t_{out}" height="14" /> [K]
 
 ## Volumenstrom vs
 <img src="https://latex.codecogs.com/svg.image?vs&space;=&space;\frac{m}{p}" title="vs = \frac{m}{p}" /> [m^3/s]
