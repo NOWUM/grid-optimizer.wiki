@@ -145,3 +145,10 @@ entspricht der maximal benötigten Pumpleistung in allen Rohren.
 > Rohrkosten <img src="https://latex.codecogs.com/svg.image?p_r" title="p_r" /> [€/m]
 
 > Länge der Rohrleitung l [m]
+
+## Netzinvestitionskosten - Annuität
+<img src="https://latex.codecogs.com/svg.image?k_{netz,&space;ann}&space;=&space;k_{netz,inv}&space;*&space;ann_{netz}" title="k_{netz, ann} = k_{netz,inv} * ann_{netz}" /> [€]
+
+> gesamte Netzinvestitionskosten <img src="https://latex.codecogs.com/svg.image?k_{netz,inv}" title="k_{netz,inv}" /> [€]
+
+> Annuitätsfaktor des Netzes <img src="https://latex.codecogs.com/svg.image?ann_{netz}" title="ann_{netz}" /> (wird mit der Lebensdauer des Netzes über eine folgende Formel bestimmt)
