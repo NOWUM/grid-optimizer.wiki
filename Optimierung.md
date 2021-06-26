@@ -15,7 +15,7 @@ Dazu werden die verschiedenen Rohrtypen bei allen Rohrleitungen geprüft und so 
 # Datenbasis für Optimierung
 Es werden alle einstellbaren Daten aus der Benutzeroberfläche für die Optimierung genutzt. Mithilfe der Formeln (TODO Link) werden daraus die Kosten berechnet.
 
-Dabei ist zu beachten, dass die Berechnungen mithilfe dieser(TODO Link) Formeln auf Stundenbasis erfolgt. Für die Bestimmung der Kosten wird daraus z.B. eine Summe über die Wärmeverluste aller 8760 Stunden oder die das Maximum der benötigte Pumpleistung zur Bestimmung der Pumpinvestitionskosten gebildet wird.
+Dabei ist zu beachten, dass die Berechnungen mithilfe [dieser](https://github.com/fhac-ewi/grid-optimizer/wiki/Formelsammlung) Formeln auf Stundenbasis erfolgt. Für die Bestimmung der Kosten wird daraus z.B. eine Summe über die Wärmeverluste aller 8760 Stunden oder die das Maximum der benötigte Pumpleistung zur Bestimmung der Pumpinvestitionskosten gebildet wird.
 
 TODO Mehr schreiben? Erklären was wofür gut ist? (z.B. Investitionskosten Pumpe setzt sich aus dem maximal benötigten Pumpstrom zusammen)
 
