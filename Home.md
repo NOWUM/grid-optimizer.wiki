@@ -4,24 +4,19 @@ Unfortunately, this wiki is written in the German language. Maybe the Google Tra
 
 
 ***
+# Grid Optimizer
+Der Grid-Optimizer dient der Bestimmung von optimalen Rohrdurchmessern in Fernwärmenetzen zu möglichst geringen jährlichen Kosten. 
 
-# Aktuelle Fragen
-- Gibt es nur eine Pumpe (am Anfang) und ist die Lage relevant?
-  > Antwort: Eine Pumpe direkt am Erzeuger. Dort dann auch die Funktionen für das Ding angeben.
-- Kann jeder beliebige Durchmesser für Leitungen angenommen werden oder nur die Dinger nach Norm? Sollte dann statt der Kostenfunktion k(Durchmesser) nicht besser für die 6(?) Typen die Investkosten pro Meter angegeben werden? 
-  > Antwort: Nein, Kostenfunktion bleibt. Aber es gibt nur eine Handvoll gültiger Durchmesser für den dann alles ausgewertet wird.
-- Der Energiebedarf wird anhand des SLP Profils berechnet. Die Input-Energie jedoch hingegen anhand der Temperaturzeitreihe. In meinem Kopf passt das nicht zu 100% übereinander. 
-  > Antwort: Ok.
-- Temperaturserie vorerst statisch. Wir haben die Werte vom Schemm fürs Jahr 2018 genommen. Dies sind 365 Tagesmittelwerte. Ok? Oder müsste man auf Stunden runtergehen? -> Folglich werde ich die Aufteilung mit dem SLP Verfahren nach Tagen machen.
-  > Antwort: Temperaturzeitreihe bleibt bei 365 TMKs, das Lastprofil bleibt bei Stunden. Massenstrom usw. auf Stundenbasis berechnen.
-- Ist der Massenstrom abhängig vom Durchmesser? (Energieverlusten)
-  > Antwort: Ja aber nein. Wir nehmen hier statische Werte an oder sowas.
+TODO Beschreibung der Software in ein paar Sätzen
 
-# Nützliche Links
+## Table of Contents
+TODO Wichtige Wiki Seiten verlinken.
 
-https://www.ingenieur.de/fachmedien/bwk/energieversorgung/dimensionierung-von-fernwaermenetzen/
+***
 
-# Konzept
+# Das Konzept
+Das folgende Konzept beschreibt den ursprünglichen Weg, den dieses Projekt nehmen sollte. Anhand der offenen [Issues](https://github.com/fhac-ewi/grid-optimizer/issues?q=is%3Aissue+is%3Aopen+-label%3Awontfix) kann der Fortschritt des Projekts überwacht werden.
+
 ## Anwendungsfall
 Dimensionierung eines Fernwärmenetzes unter Berücksichtigung der Kosten. Die Software soll über eine Webseite plattformunabhängig genutzt werden können.
 
@@ -85,19 +80,3 @@ Dimensionierung eines Fernwärmenetzes unter Berücksichtigung der Kosten. Die S
 - Optimierung des Leitungsnetzes. Wo müssten die Leitungen im Idealfall liegen und in welche Richtung fließt die Energie?
 - Dimensionierung einer Erzeugungsanlage (auf Basis der Anschlussnutzer + Leitungsnetz)
 - Mehrere Erzeugungsanlagen optimieren anhand der Nachfragekurve
-
-## Quellen 
-[[1] Dimensionierung von Fernwärmenetzen](https://www.ingenieur.de/fachmedien/bwk/energieversorgung/dimensionierung-von-fernwaermenetzen/)
-
-[[2] Diverse Berechnungsformeln](https://www.schweizer-fn.de/rohr/rohrleitung/rohrleitung.php) TODO oder Formeln in altem Vorlesungssatz finden
-
-## Fragen
-- Wie setzen sich laufende Kosten eines Fernwärmenetzes zusammen? Optimieren wir unser Netz auf Basis der Investitionskosten oder verwenden wir zusätzlich die laufenden Kosten für x Jahre?
-- Gehören die Wärmeverluste zu der Optimierung der Netzdimensionierung oder zur Kraftwerksoptimierung?
-
-## Aufgabenpakete
-- ~~Schöne, einfach zu bedienende~~ Bedienbare Benutzeroberfläche
-- Programmschnittstelle (siehe Sektion Eingabe)
-- Implementierung verschiedener Berechnungsformeln (siehe Sektion Verarbeitung)
-- Ausgabe der berechneten Werte (siehe Sektion Ausgabe)
-- Dokumentation & Test der Software
