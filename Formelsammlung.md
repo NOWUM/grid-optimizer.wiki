@@ -160,17 +160,31 @@ Anhand eines Parameters wird mit der Kostenfunktion, die in den Metadaten der An
 > gesamte Netzinvestitionskosten <img src="https://latex.codecogs.com/svg.image?k_{netz,inv}" title="k_{netz,inv}" /> [€]
 
 ## gesamte Pumpinvestitionskosten
+Anhand von Parametern wird mit der Kostenfunktion, die in den Metadaten der Anwendung angegeben wird, die gesamten Investitionskosten bestimmt.
 <img src="https://latex.codecogs.com/svg.image?k_{pump,&space;inv}&space;=&space;kostenfunktion(\frac{Q_{max}}{1.000*eff_{hydr}*eff_{el}})" title="k_{pump, inv} = kostenfunktion(\frac{Q_{max}}{1.000*eff_{hydr}*eff_{el}})" />
 [€]
 
 > maximal benötigte Pumpleistung <img src="https://latex.codecogs.com/svg.image?Q_{max}" title="Q_{max}" /> [W]
 
+> hydraulischer Wirkungsgrad <img src="https://latex.codecogs.com/svg.image?eff_{hydr}" title="eff_{hydr}" /> 
+
+> elektrischer Wirkungsgrad <img src="https://latex.codecogs.com/svg.image?eff_{el}" title="eff_{el}" /> 
+
 ## Pumpinvestitionskosten - Annuität
-<img src="https://latex.codecogs.com/svg.image?k_{netz,&space;ann}&space;=&space;k_{netz,inv}&space;*&space;ann_{netz}" title="k_{netz, ann} = k_{netz,inv} * ann_{netz}" /> [€]
+<img src="https://latex.codecogs.com/svg.image?k_{pump,&space;ann}&space;=&space;k_{pump,inv}&space;*&space;ann_{pump}" title="k_{pump, ann} = k_{pump,inv} * ann_{pump}" /> [€]
 
-> gesamte Netzinvestitionskosten <img src="https://latex.codecogs.com/svg.image?k_{netz,inv}" title="k_{netz,inv}" /> [€]
+> gesamte Pumpinvestitionskosten <img src="https://latex.codecogs.com/svg.image?k_{pump,inv}" title="k_{pump,inv}" /> [€]
 
-> Annuitätsfaktor des Netzes <img src="https://latex.codecogs.com/svg.image?ann_{netz}" title="ann_{netz}" /> (wird mit der Lebensdauer des Netzes über eine folgende Formel bestimmt)
+> Annuitätsfaktor der Pumpe <img src="https://latex.codecogs.com/svg.image?ann_{pump}" title="ann_{pump}" /> (wird mit der Lebensdauer der Pumpe über eine folgende Formel bestimmt)
 
-## Operationskosten des Netzes
-TODO
+## Operationskosten der Pumpe
+<img src="https://latex.codecogs.com/svg.image?k_{pump,&space;oper}&space;=&space;\frac{Q}{1.000*eff_{hydr}*eff_{el}}*k_{el}" title="k_{pump, oper} = \frac{Q}{1.000*eff_{hydr}*eff_{el}}*k_{el}" />
+
+> benötigte Pumpleistung im gesamten Jahr Q [Wh]
+
+> hydraulischer Wirkungsgrad <img src="https://latex.codecogs.com/svg.image?eff_{hydr}" title="eff_{hydr}" /> 
+
+> elektrischer Wirkungsgrad <img src="https://latex.codecogs.com/svg.image?eff_{el}" title="eff_{el}" /> 
+
+> Stromkosten <img src="https://latex.codecogs.com/svg.image?k_{el}" title="k_{el}" /> [€/kWh]
+
