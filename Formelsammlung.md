@@ -45,25 +45,6 @@ Hier werden die verwendeten Formeln mit den passenden Einheiten aufgelistet.
 Der Druckverlust an einem Knoten ist das Maximum aller Druckverluste der angeschlossenen Rohre. Sollte kein Rohr angeschlossen sein, ist der Druckverlust 0.
 [Bar]
 
-## benötigte Pumpleistung Q_pump
-<img src="https://latex.codecogs.com/svg.image?Q_{Pump}&space;=&space;l_{Druck}&space;*&space;100.000*&space;vs" title="Q_{Pump} = l_{Druck} * 100.000 * vs" />
-[W]
-
-> Druckverlust in den Rohrleitungen <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [Bar]
-
-> Volumenstrom vs [m^3/s]
-
-## in einem Knoten maximal benötigte Pumpleistung
-entspricht der maximal benötigten Pumpleistung in allen Rohren.
-
-<img src="https://latex.codecogs.com/svg.image?Q_{Knoten}&space;=&space;(l_{Druck}&space;&plus;&space;l_{Knoten})&space;*&space;100.000&space;*&space;vs" title="Q_{Knoten} = (l_{Druck} + l_{Knoten}) * 100.000 * vs" />
-[W]
-
-> Druckverlust im Rohr <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [Bar]
-
-> am Knoten angeschlossener maximaler Druckverlust <img src="https://latex.codecogs.com/svg.image?l_{Knoten}" title="l_{Knoten}" /> [Bar]
-
-> Volumenstrom vs [m^3/s]
 
 ## Wärmeverlust im Rohr
 <img src="https://latex.codecogs.com/svg.image?Q_v&space;=&space;\frac{4\pi&space;l&space;(\frac{flow_{in}-flow_{out}}{2}&space;-T_{ground})}{\frac{1}{\lambda&space;_{pipe}}ln(\frac{r_{out}}{r_{in}})&space;&plus;&space;\frac{1}{\lambda&space;_{ground}}&space;ln(\frac{4(r_{out}&space;&plus;&space;h_{ue})}{r_{out}})&plus;&space;\frac{1}{\lambda&space;_{ground}}ln(((\frac{2(r_{out}&plus;h_{ue})}{a&space;&plus;&space;2r_{out}})^2)&plus;1)^{0,5})}" title="Q_v = \frac{4\pi l (\frac{flow_{in}-flow_{out}}{2} -T_{ground})}{\frac{1}{\lambda _{pipe}}ln(\frac{r_{out}}{r_{in}}) + \frac{1}{\lambda _{ground}} ln(\frac{4(r_{out} + h_{ue})}{r_{out}})+ \frac{1}{\lambda _{ground}}ln(((\frac{2(r_{out}+h_{ue})}{a + 2r_{out}})^2)+1)^{0,5})}" /> 
@@ -88,6 +69,26 @@ entspricht der maximal benötigten Pumpleistung in allen Rohren.
 > mittlere Überdeckungshöhe der vergrabenen Rohrleitung <img src="https://latex.codecogs.com/svg.image?h_{ue}" title="h_{ue}" /> [m] 
 
 > Abstand zwischen der Vorlauf- und Rücklaufleitung a [m] 
+
+## benötigte Pumpleistung Q_pump
+<img src="https://latex.codecogs.com/svg.image?Q_{Pump}&space;=&space;l_{Druck}&space;*&space;100.000*&space;vs" title="Q_{Pump} = l_{Druck} * 100.000 * vs" />
+[W]
+
+> Druckverlust in den Rohrleitungen <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [Bar]
+
+> Volumenstrom vs [m^3/s]
+
+## in einem Knoten maximal benötigte Pumpleistung
+entspricht der maximal benötigten Pumpleistung in allen Rohren.
+
+<img src="https://latex.codecogs.com/svg.image?Q_{Knoten}&space;=&space;(l_{Druck}&space;&plus;&space;l_{Knoten})&space;*&space;100.000&space;*&space;vs" title="Q_{Knoten} = (l_{Druck} + l_{Knoten}) * 100.000 * vs" />
+[W]
+
+> Druckverlust im Rohr <img src="https://latex.codecogs.com/svg.image?l_{Druck}" title="l_{Druck}" /> [Bar]
+
+> am Knoten angeschlossener maximaler Druckverlust <img src="https://latex.codecogs.com/svg.image?l_{Knoten}" title="l_{Knoten}" /> [Bar]
+
+> Volumenstrom vs [m^3/s]
 
 ## Allokierte Temperatur T_all
 <img src="https://latex.codecogs.com/svg.image?\dpi{110}&space;T_{all}&space;=&space;\frac{T_D&space;&plus;&space;0,5&space;T_{D-1}&space;&plus;&space;0,25&space;T_{D-2}&space;&plus;&space;0,125&space;T_{D-3}}{1&space;&plus;&space;0,5&space;&plus;&space;0,25&space;&plus;&space;0,125}" title="T_{all} = \frac{T_D + 0,5 T_{D-1} + 0,25 T_{D-2} + 0,125 T_{D-3}}{1 + 0,5 + 0,25 + 0,125}" height="60"/>  [C]
