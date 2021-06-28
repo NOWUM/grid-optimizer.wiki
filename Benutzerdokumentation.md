@@ -1,5 +1,7 @@
-### Nutze den Grid-Optimizer online: https://grid-optimizer.herokuapp.com/
-Alternativ kannst du diesen bei dir auf deinem Computer ausführen. Eine genaue Anleitung findest du [hier](https://github.com/fhac-ewi/grid-optimizer#self-hosted).
+### Grid-Optimizer nutzen
+Der Grid-Optimizer ist online unter diesem Link aufrufbar: https://grid-optimizer.herokuapp.com/
+
+Für schnellere Berechnungen kann der Grid-Optimizer aber auch auf dem eigenen PC (self hosted) gestartet werden. Eine genaue Anleitung findest du [hier](https://github.com/fhac-ewi/grid-optimizer#self-hosted).
 
 # Beschreibung der Funktionen
 
