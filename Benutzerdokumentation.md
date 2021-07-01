@@ -27,8 +27,6 @@ Um diese Netzpunkte zu verknüpfen, werden Verbindungen (ausgehend vom roten Kas
 
 Jederzeit kann der aktuelle Stand des erzeugten Netzes über den Button `Wolke ↓` als `.json` Datei heruntergeladen und so für die spätere Verwendung gespeichert werden.
 
-## Max Massenstrom
-Nachdem das Netz im Reiter `Editor` modelliert wurde, kann mit dem Knopf `Massenstrom bestimmen` (unten rechts im Reiter `Editor`) der Massenstrom im Netz bestimmt werden. Im Reiter `Max Massenstrom` wird dann die Außentemperatur, Vorlauf/Rücklauf Temperaturen, Wärmebedarf sowie der daraus resultierende Massenstrom pro Stunde im Jahr angezeigt.
 
 ## Optimierung
 Nachdem das Netz im Reiter `Editor` modelliert wurde, kann mit dem Knopf `Optimiere Netz` die Netzoptimierung durchgeführt werden. Hierbei werden die Informationen aus dem Reiter `Meta Data` und das modellierte Netz genommen und die Rohrdurchmesser hinsichtlich der Kosten optimiert.
