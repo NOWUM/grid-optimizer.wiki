@@ -33,3 +33,8 @@ Nachdem das Netz im Reiter `Editor` modelliert wurde, kann mit dem Knopf `Optimi
 Die verwendeten Formeln sind in der [Formelsammlung](https://github.com/fhac-ewi/grid-optimizer/wiki/Formelsammlung) beschrieben.
 
 Das Ergebnis der Optimierung wird direkt im Reiter `Editor` dargestellt. An jeder Rohrleitung wird der optimale Durchmesser angezeigt und in dem Kasten auf der rechten Seite sind die Gesamtkosten zu sehen.
+
+TODO
+- STRG + Klick auf Node oder Pipe in Editor verlinkt direkt auf Optimierungsergebnis
+- Im Editor werden Infos zum gesamten Grid + laufenden Optimierung angezeigt
+- Optimierung Excel Download
