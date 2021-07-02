@@ -21,6 +21,20 @@ Mit diesem (und in allen anderen) Diagrammen kann interagiert werden. Es können
 Der Reiter `Meta Daten` dient zur Eingabe diverser Parameter, die für die Optimierung benötigt werden. 
 
 TODO Tabellarische Auflistung aller Parameter, deren Eingabeformat und Beschreibung.
+&nbsp;
+
+| Parameter     | Eingabeformat | Beschreibung | 
+| ------------- | ------------  | ------------ | 
+| Temperaturzeitreihe | Auswahl | aus den vergebenen Temperaurzeitreihen kann eine ausgewählt werden, auf der aufbauend die Rechnungen durchgeführt werden |
+| Pumpeninvestitionskosten | Funktion |  |
+| Kosten Wärmeverluste | €/kWh | definiert die Kosten die ein kWh Wärmeverlust kosten|
+| Auslegungszeit des Netzes | Jahre | legt die Auslegungszeit des Netzes fest|
+| Auslegungszeit der Pumpe | Jahre | |
+| Weighted Average Cost of Capital | % | |
+| Elektrizitätskosten Pumpstation | €/kWh||
+| Elektrische Effizienz (Wirkungsgrad) | % | |
+| Hydraulische Effizienz (Wirkungsgrad) | % ||
+
 
 Alle Parameter sind bereits mit plausiblen Standardwerten vorbelegt, die natürlich jederzeit geändert werden können.
 
