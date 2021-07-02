@@ -90,14 +90,16 @@ Durch die Tastenkombination STRG+Klick auf ein Netzelement springt die Webanwend
 
 
 ## Optimierung
-TODO Abschnitt überarbeiten
+Der letzte Reiter `Optimierung` beinhaltet das Ergebnis der Optimierung. Der Reiter wird erst freigeschaltet, nachdem die Optimierung des Fernwärmenetzes abgeschlossen ist. Der Inhalt dieses Reiters ist in vier Sektionen unterteilt.
 
-Nachdem das Netz im Reiter `Editor` modelliert wurde, kann mit dem Knopf `Optimiere Netz` die Netzoptimierung durchgeführt werden. Hierbei werden die Informationen aus dem Reiter `Meta Data` und das modellierte Netz genommen und die Rohrdurchmesser hinsichtlich der Kosten optimiert.
-Die verwendeten Formeln sind in der [Formelsammlung](https://github.com/fhac-ewi/grid-optimizer/wiki/Formelsammlung) beschrieben.
+In der Download Sektion kann ein Excel Bericht mit den wesentlichen Kennzahlen heruntergeladen werden. Die Excel beinhaltet eine Darstellung des Trassenplans, die Kennzahlen je Knoten und Rohrleitungen, sowie einer Übersicht der Kosten.
 
-Das Ergebnis der Optimierung wird direkt im Reiter `Editor` dargestellt. An jeder Rohrleitung wird der optimale Durchmesser angezeigt und in dem Kasten auf der rechten Seite sind die Gesamtkosten zu sehen.
+Die zweite Sektion zeigt die Kosten für das Fernwärmenetz an. Die Gesamtkosten errechnen sich durch die jährlichen Investitionskosten und den Betriebskosten (Netzerhaltung, Pumpstrom, Wärmeverluste).
 
-TODO
-- STRG + Klick auf Node oder Pipe in Editor verlinkt direkt auf Optimierungsergebnis
-- Im Editor werden Infos zum gesamten Grid + laufenden Optimierung angezeigt
-- Optimierung Excel Download
+Die dritte Sektion zeigt je Netzelement Diagramme zum Wärmebedarf (resultierend aus dem Wärmebedarf der Entnahmestellen + Wärmeverlusten in Rohrleitungen), dem daraus resultierenden Massenstrom, dem anliegenden Druckverlust, der daraus resultierenden Pumpleistung und der Temperaturen von Vor- und Rücklauf an. Die Diagramme beinhalten für jede Stunde im Jahr einen Wert.
+
+_Hinweis: Die Wärmeverluste haben aktuell keine Auswirkung auf die Temperaturen von Vor- und Rücklauf, obwohl sie das in der Praxis haben. In der Berechnung wird in jedem Netzelement die Vor- und Rücklauftemperatur des Einspeisepunkts angenommen._
+
+Die letzte Sektion zeigt für jede Rohrleitung den Volumenstrom, die Wärmeverluste in der Leitung, den Druckverlust in der Rohrleitung, den daraus resultierenden gesamten Druckverlust (Druckverlust des angeschlossenen Netzelements + Druckverlust in Leitung) und die benötigte Pumpleistung an.
+
+Die optimalen Rohrdurchmesser, mit denen die jährlichen Kosten erzielt werden konnten, sind direkt in dem Reiter `Editor` dargestellt.
