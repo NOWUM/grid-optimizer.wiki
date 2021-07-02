@@ -4,6 +4,17 @@ Der Grid-Optimizer ist online unter diesem Link aufrufbar: https://grid-optimize
 Für schnellere Berechnungen kann der Grid-Optimizer aber auch auf dem eigenen PC (self hosted) gestartet werden. Eine genaue Anleitung findest du [hier](https://github.com/fhac-ewi/grid-optimizer#self-hosted).
 
 # Beschreibung der Funktionen
+In den folgenden Abschnitten sind die Funktionen je Ansicht der Webseite detailliert beschrieben.
+
+TODO Bild einfügen
+Durch einen Klick auf das Fragezeichen oben links neben dem Logo wird eine interaktive UserTour gestartet, die alle Funktionen noch einmal kurz erklärt.
+
+## Formel check
+Dieser Reiter ermöglicht es die Aufteilung eines Wärmebedarfs mithilfe eines Lastprofils und einer Temperaturzeitreihe zu prüfen. Nach Eingabe dieser drei Werte kann über den Button „Berechnen“ der Wärmebedarf auf das Jahr verteilt werden. Das Ergebnis wird in dem interaktiven Diagramm darunter dargestellt.
+
+TODO Bild
+
+Mit diesem (und in allen anderen) Diagrammen kann interagiert werden. Es können z.B. einzelne einzelne Datenpunkte angezeigt, in das Diagramm herein gezoomt oder Zeitreihen ausgeblendet werden.
 
 ## Meta Daten
 Im Reiter `Meta Daten` können diverse Parameter (z.B. Temperaturzeitreihe, verschiedene Kosten für Optimierung, Rohrtypen, ...) spezifiziert werden. 
