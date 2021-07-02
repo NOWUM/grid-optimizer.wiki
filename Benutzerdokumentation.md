@@ -64,6 +64,8 @@ Durch die Tastenkombination STRG+Klick auf ein Netzelement springt die Webanwend
 
 
 ## Optimierung
+TODO Abschnitt überarbeiten
+
 Nachdem das Netz im Reiter `Editor` modelliert wurde, kann mit dem Knopf `Optimiere Netz` die Netzoptimierung durchgeführt werden. Hierbei werden die Informationen aus dem Reiter `Meta Data` und das modellierte Netz genommen und die Rohrdurchmesser hinsichtlich der Kosten optimiert.
 Die verwendeten Formeln sind in der [Formelsammlung](https://github.com/fhac-ewi/grid-optimizer/wiki/Formelsammlung) beschrieben.
 
