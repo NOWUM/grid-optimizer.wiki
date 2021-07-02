@@ -32,10 +32,19 @@ Der folgende Abschnitt beschreibt das eigentliche Optimierungsverfahren. Die Opt
 
 ### Initialisierung des Netzes
 Zu Beginn werden alle Rohrleitungen mit einem praktisch unmöglichen Rohrtyp initialisiert. Das Besondere an diesem Rohrtyp ist, dass dieser keine Wärmeverluste und keine Druckverluste aufweist. Durch sehr hohe fiktive Kosten von 9.999.999 € pro Meter wird dieser fiktive Typ jedoch schnell gegen realistische Rohrtypen ersetzt.
-Der fiktive Rohrtyp hilft im ersten Optimierungsschritt alle Rohre entlang des kritischen Pfads zu optimieren und somit den maximalen Druckverlust ungefähr einzustellen.
+Der fiktive Rohrtyp hilft im ersten Optimierungsschritt alle Rohre entlang des längsten Pfads zu optimieren und somit den maximalen Druckverlust entlang des längsten Pfads ungefähr einzustellen.
 
 ### Längster Pfad 
-Im ersten Optimierungsschritt wird der kritische Pfad optimiert. Dieser ist der längste Weg zwischen Einspeisepunkt und Entnahmestelle im gesamten Netz. Alle Rohre auf diesem Pfad werden rückwärts, also von Entnahmestelle in Richtung Einspeisepunkt, untersucht und optimiert. 
+Im ersten Optimierungsschritt werden die Rohrleitungen entlang des längsten Pfads optimiert. _Oftmals wird dieser auch als kritischer Pfad bezeichnet. In diesem Projekt ist der kritische Pfad als Pfad mit dem höchsten Druckverlust definiert. Dieser muss nicht zwangsläufig der längste Pfad sein._ 
+Alle Rohrleitungen zwischen Einspeisepunkt und der am weitesten entfernten Entnahmestelle werden nacheinander einzeln optimiert. Dazu wird für jede Rohrleitung nacheinander alle möglichen Rohrtypen ausprobiert und der Typ mit den günstigsten Gesamtkosten ausgewählt. 
+
+Der längste Pfad wird solange iterativ optimiert, bis es keine Veränderung mehr zu dem vorherigen Durchlauf gibt. 
+
+### Schicht für Schicht
+Im zweiten Optimierungsschritt werden die Rohrleitungen hinsichtlich der Distanz in Rohrleitungen zum Einspeisepunkt sortiert. Es werden zuerst die Rohrleitungen, welche direkt an den Einspeisepunkt angeschlossen sind, optimiert. Anschließend wird die nächste Ebene an Rohrleitungen, also jene, die an einem Netzelement angeschlossen sind, welches direkt mit dem Einspeisepunkt verbunden sind, untersucht. Das Verfahren wird solange wiederholt bis alle Rohrleitungen untersucht wurden.
 
 
-TODO Je Punkt etwas schreiben 
+### Weitere Anmerkungen
+Es wurden zahlreiche Strategien ausprobiert und letztendlich wieder verworfen. Keine Strategie konnte das Ergebnis, der doch recht einfach gewählten Optimierungsmethoden, verbessern. 
+
+An dieser Stelle möchte ich die Optimierungsstrategie `LowerPressureLoss10` einführen, welche versucht eine optimale Lösung herbeizuführen, indem der längste Pfad der Pfad mit dem höchsten Druckverlust (kritischer Pfad) wird. Die Strategie untersucht dafür alle Pfade, die einen höheren Druckverlust als der längste Pfad haben, und optimiert alle enthaltenen Rohrleitungen gemeinsam. Dies bedeutet, dass die Durchmesser aller Rohre zeitgleiche vergrößert werden und erst hinterher die Kosten untersucht werden. Dieses Verfahren ist jedoch sehr zeitintensiv, da die Anzahl der Untersuchungen `n^k` beträgt, wobei n die Anzahl der größeren Rohrdurchmesser ist und k die Anzahl der Rohrleitungen. Test bei verschiedenen Grids haben gezeigt, dass diese zeitintensive Suche kein besseres Ergebnis liefern konnte.
