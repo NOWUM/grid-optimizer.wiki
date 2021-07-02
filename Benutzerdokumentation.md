@@ -21,7 +21,7 @@ Der Reiter `Meta Daten` dient zur Eingabe diverser Parameter, die für die Optim
 
 | Parameter     | Eingabeformat | Beschreibung | 
 | ------------- | ------------  | ------------ | 
-| Temperaturzeitreihe | Auswahl | Aus den vergebenen Temperaurzeitreihen kann eine ausgewählt werden, mit der z.B. die Wärmeverteilung durchgeführt wird. |
+| Temperaturzeitreihe | Auswahl | Aus den vergebenen Temperaturzeitreihen kann eine ausgewählt werden, mit der z.B. die Wärmeverteilung durchgeführt wird. |
 | Pumpeninvestitionskosten | Funktion `f(x)=€, x=Pumpleistung in kW`| Investitionskosten für Pumpe in Abhängigkeit der maximal benötigten Pumpleistung. |
 | Kosten Wärmeverluste | €/kWh | Zusätzliche Kosten je kWh Wärmeverlust in den Rohrleitungen. |
 | Auslegungszeit des Netzes | Jahre | Nutzungsdauer des Netzes. Wird mit WACC zu Annuität umgerechnet. |
