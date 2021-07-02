@@ -60,7 +60,7 @@ TODO Tabellen je Typ mit Parametern Eingabeformat und Beschreibung.
 | Lastprofil | Auswahlfeld | bestimmt, welches Lastprofil (EFH, MFH) verwendet wird |
 | Replica | Anzahl Häuser | führt dazu, dass die eingegebene Entnahmestelle n-Mal mit den gleichen Parametern erzeugt wird. Auch das Rohr, welches die Entnahmestelle mit Energie versorgt, wird n-Mal angelegt und entsprechend bei der Optimierung berücksichtigt |
  
-Die angelegten Netzelemente können durch „gedrückt halten und ziehen“ auf dem Brett verschoben und neu angeordnet werden. Durch Doppelklick auf ein Netzelement können die Parameter angesehen/bearbeite oder das Element gelöscht werden.
+Die angelegten Netzelemente können durch „gedrückt halten und ziehen“ auf dem Brett verschoben und neu angeordnet werden. Durch Doppelklick auf ein Netzelement können die Parameter angesehen/bearbeitet oder das Element gelöscht werden.
 
 Nachdem Netzelemente angelegt wurden, können Rohrleitungen zwischen diesen gezogen werden. Die blauen Punkte an einem Netzelement symbolisieren jeweils Ausgänge und die roten Punkte jeweils Eingänge eines Netzelements. Die Leitungen müssen immer von einem blauen zu einem roten Punkt gezogen werden. Nach Verbindung zweier Punkte erscheint ein Fenster, welches nach der Rohrlänge in Metern und der Überdeckungshöhe in Metern fragt. Sobald dieses Fenster gefüllt und bestätigt ist, wird die Rohrleitung angezeigt.
 
