@@ -71,7 +71,6 @@ Am unteren Rand des Bildschirms finden sich drei weitere Buttons.
 Der Button `Wolke ↓` ermöglicht es den aktuellen Stand des modellierten Netzes herunterzuladen. Die heruntergeladene Datei kann zu einem späteren Zeitpunkt über den Button `Wolke ↑` wieder hochgeladen. Dadurch kann das Netz zu einem späteren Zeitpunkt weiter modelliert werden. Die Webanwendung unterstützt Drag & Drop, wodurch das Hochladen von Netzen noch einfacherer wird.
 
 In dem Ordner `/example` TODO sind bereits einige Beispiele abgelegt, welche mit dem Drag & Drop Verfahren hochgeladen und anschließend optimiert werden können.
-TODO Button 'Massenstrom bestimmten'
 
 Der Button `Optimiere Netz` ermöglicht die Optimierung der Rohrdurchmesser innerhalb des modellierten Fernwärmenetzes. Nach dem Start erscheint auf der linken Seite ein Kasten, mit dem Fortschritt der Optimierung. 
 
