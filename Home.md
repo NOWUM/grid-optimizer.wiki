@@ -5,9 +5,9 @@ Unfortunately, this wiki is written in the German language. Maybe the Google Tra
 
 ***
 # Grid Optimizer
-Der Grid-Optimizer dient der Bestimmung von optimalen Rohrdurchmessern in Fernwärmenetzen zu möglichst geringen jährlichen Kosten. 
+Der Grid-Optimizer dient der Bestimmung der optimalen Rohrdurchmesser in Fernwärmenetzen zu möglichst geringen jährlichen Kosten. 
 
-TODO Beschreibung der Software in ein paar Sätzen
+In der Webanwendung können diverse Kostenparameter und der Trassenplan mit Einspeisepunkt, Kreuzungspunkten und Entnahmestellen eingegeben werden. Die Anwendung optimiert dann in wenigen Sekunden die Rohrdurchmesser und zeigt ausführliche Statistiken über die Berechnung an.
 
 ## Table of Contents
 1. [Benutzeranleitung](./Benutzerdokumentation)
