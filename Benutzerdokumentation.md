@@ -48,13 +48,17 @@ Der Reiter `Editor` ermöglicht die Eingabe von Netzeinbauten und Rohrleitungen.
 Auf der rechten Seite können über die Buttons neue Elemente von den drei Netzeinbauten erzeugt werden. Nach einem Klick auf einen dieser Buttons erscheint eine Eingabemaske, die die notwendigen Parameter abfragt.
 
 TODO Tabellen je Typ mit Parametern Eingabeformat und Beschreibung.
-- Name
-- Vorlauftemperatur
-- Rücklauftemperatur
-- Wärmebedarf
-- Druckverlust
-- Lastprofil
-- Replica: Führt dazu, dass die eingegebene Entnahmestelle n-Mal mit den gleichen Parametern erzeugt wird. Auch das Rohr, welches die Entnahmestelle mit Energie versorgt, wird n-Mal angelegt und entsprechend bei der Optimierung berücksichtigt.
+
+&nbsp;
+| Parameter     | Eingabeformat | Beschreibung | 
+| ------------- | ------------  | ------------ | 
+| Name | Freitextfeld | legt den Namen der Netzeinbaute fest |
+| Vorlauftemperatur | Funktion |  |
+| Rücklauftemperatur | Funktion | |
+| Wärmebedarf | kWh | |
+| Druckverlust | bar | |
+| Lastprofil | Auswahlfeld | bestimmt, welches Lastprofil (EFH, MFH) verwendet wird |
+| Replica | Anzahl Häuser | führt dazu, dass die eingegebene Entnahmestelle n-Mal mit den gleichen Parametern erzeugt wird. Auch das Rohr, welches die Entnahmestelle mit Energie versorgt, wird n-Mal angelegt und entsprechend bei der Optimierung berücksichtigt |
  
 Die angelegten Netzelemente können durch „gedrückt halten und ziehen“ auf dem Brett verschoben und neu angeordnet werden. Durch Doppelklick auf ein Netzelement können die Parameter angesehen/bearbeite oder das Element gelöscht werden.
 
