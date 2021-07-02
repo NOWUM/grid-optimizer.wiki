@@ -18,20 +18,18 @@ Mit diesem (und in allen anderen) Diagrammen kann interagiert werden. Es können
 ## Meta Daten
 Der Reiter `Meta Daten` dient zur Eingabe diverser Parameter, die für die Optimierung benötigt werden. 
 
-TODO Tabellarische Auflistung aller Parameter, deren Eingabeformat und Beschreibung.
-&nbsp;
 
 | Parameter     | Eingabeformat | Beschreibung | 
 | ------------- | ------------  | ------------ | 
-| Temperaturzeitreihe | Auswahl | aus den vergebenen Temperaurzeitreihen kann eine ausgewählt werden, auf der aufbauend die Rechnungen durchgeführt werden |
-| Pumpeninvestitionskosten | Funktion |  |
-| Kosten Wärmeverluste | €/kWh | definiert die Kosten, die ein kWh Wärmeverlust kosten|
-| Auslegungszeit des Netzes | Jahre | legt die Auslegungszeit des Netzes fest|
-| Auslegungszeit der Pumpe | Jahre | |
-| Weighted Average Cost of Capital | % | |
-| Elektrizitätskosten Pumpstation | €/kWh||
-| Elektrische Effizienz (Wirkungsgrad) | % | |
-| Hydraulische Effizienz (Wirkungsgrad) | % ||
+| Temperaturzeitreihe | Auswahl | Aus den vergebenen Temperaurzeitreihen kann eine ausgewählt werden, mit der z.B. die Wärmeverteilung durchgeführt wird. |
+| Pumpeninvestitionskosten | Funktion `f(x)=€, x=Pumpleistung in kW`| Investitionskosten für Pumpe in Abhängigkeit der maximal benötigten Pumpleistung. |
+| Kosten Wärmeverluste | €/kWh | Zusätzliche Kosten je kWh Wärmeverlust in den Rohrleitungen. |
+| Auslegungszeit des Netzes | Jahre | Nutzungsdauer des Netzes. Wird mit WACC zu Annuität umgerechnet. |
+| Auslegungszeit der Pumpe | Jahre | Nutzungsdauer der Pumpe. Wird mit WACC zu Annuität umgerechnet. |
+| Weighted Average Cost of Capital | % | Zinssatz |
+| Elektrizitätskosten Pumpstation | €/kWh| Kosten je kWh elektrischer Energie, die zum Betrieb der Pumpe benötigt wird. |
+| Elektrische Effizienz (Wirkungsgrad) | % | Wirkungsgrad elektrisch der Pumpe. |
+| Hydraulische Effizienz (Wirkungsgrad) | % | Wirkungsgrad hydraulisch der Pumpe. |
 
 
 Alle Parameter sind bereits mit plausiblen Standardwerten vorbelegt, die natürlich jederzeit geändert werden können.
@@ -45,18 +43,15 @@ Der Reiter `Editor` ermöglicht die Eingabe von Netzeinbauten und Rohrleitungen.
 
 Auf der rechten Seite können über die Buttons neue Elemente von den drei Netzeinbauten erzeugt werden. Nach einem Klick auf einen dieser Buttons erscheint eine Eingabemaske, die die notwendigen Parameter abfragt.
 
-TODO Tabellen je Typ mit Parametern Eingabeformat und Beschreibung.
-
-&nbsp;
 | Parameter     | Eingabeformat | Beschreibung | 
 | ------------- | ------------  | ------------ | 
-| Name | Freitextfeld | legt den Namen der Netzeinbaute fest |
-| Vorlauftemperatur | Funktion |  |
-| Rücklauftemperatur | Funktion | |
-| Wärmebedarf | kWh | |
-| Druckverlust | bar | |
-| Lastprofil | Auswahlfeld | bestimmt, welches Lastprofil (EFH, MFH) verwendet wird |
-| Replica | Anzahl Häuser | führt dazu, dass die eingegebene Entnahmestelle n-Mal mit den gleichen Parametern erzeugt wird. Auch das Rohr, welches die Entnahmestelle mit Energie versorgt, wird n-Mal angelegt und entsprechend bei der Optimierung berücksichtigt |
+| Name | Freitextfeld | Anzeigenamen für das Netzelement. |
+| Vorlauftemperatur | Funktion `f(x)=°C, x=Außentemperatur` | Funktion zur Bestimmung der Vorlauftemperatur in Abhängigkeit der Außentemperatur. |
+| Rücklauftemperatur | Funktion `f(x)=°C, x=Außentemperatur` | Funktion zur Bestimmung der Rücklauftemperatur in Abhängigkeit der Außentemperatur. |
+| Wärmebedarf | kWh | Wärmebedarf der Entnahmestelle über das gesamte Jahr. |
+| Druckverlust | Bar | Druckverlust der Entnahmestelle. (z.B. Wärmetauscher) |
+| Lastprofil | Auswahlfeld | Lastprofil zur Aufteilung des gesamten Wärmebedarfs auf die einzelnen Stunden. |
+| Replica | Anzahl Häuser | Erzeugt die eingegebene Entnahmestelle n-Mail mit den gleichen Parametern. Auch das Rohr, welches die Entnahmestelle mit Energie versorgt, wird n-Mal angelegt und entsprechend bei der Optimierung berücksichtigt. |
  
 Die angelegten Netzelemente können durch „gedrückt halten und ziehen“ auf dem Brett verschoben und neu angeordnet werden. Durch Doppelklick auf ein Netzelement können die Parameter angesehen/bearbeitet oder das Element gelöscht werden.
 
@@ -70,11 +65,24 @@ Am unteren Rand des Bildschirms finden sich drei weitere Buttons.
 
 Der Button `Wolke ↓` ermöglicht es den aktuellen Stand des modellierten Netzes herunterzuladen. Die heruntergeladene Datei kann zu einem späteren Zeitpunkt über den Button `Wolke ↑` wieder hochgeladen. Dadurch kann das Netz zu einem späteren Zeitpunkt weiter modelliert werden. Die Webanwendung unterstützt Drag & Drop, wodurch das Hochladen von Netzen noch einfacherer wird.
 
-In dem Ordner `/example` TODO sind bereits einige Beispiele abgelegt, welche mit dem Drag & Drop Verfahren hochgeladen und anschließend optimiert werden können.
+In dem Ordner [`/example`](https://github.com/fhac-ewi/grid-optimizer/tree/main/example) sind bereits einige Beispiele abgelegt, welche mit dem Drag & Drop Verfahren hochgeladen und anschließend optimiert werden können.
 
 Der Button `Optimiere Netz` ermöglicht die Optimierung der Rohrdurchmesser innerhalb des modellierten Fernwärmenetzes. Nach dem Start erscheint auf der linken Seite ein Kasten, mit dem Fortschritt der Optimierung. 
 
-TODO Inhalt des Kastens
+Der Kasten enthält ...
+- den Zustand der letzten Optimierung. (Abgeschlossen oder noch aktiv)
+- die eindeutige Kennung der letzten Optimierung.
+- die Anzahl der bisher untersuchen Möglichkeiten (Rohrtypen in Rohren).
+- die Anzahl der bisher durchgeführten Aktualisierungen von Rohrtypen.
+- die vergangene Zeit seit Start der Optimierung. 
+- der jährliche Energiebedarf aller Entnahmestellen.
+- der jährliche Wärmeverlust aller Rohrleitungen.
+- der maximale Massenstrom, der am Einspeisepunkt in der Stunde mit dem meisten Energiebedarf anliegt.
+- der maximale Druckverlust, der am Einspeisepunkt in einer Stunde im Jahr anliegt.
+- die maximal benötigte Pumpleistung, die in mindestens einer Stunde im Jahr benötigt wird. (Wird zur Dimensionierung der Pumpe benötigt. Die Berechnung der elektrischen Energie wird Stundengenau mit der jeweils benötigten Leistung ausgerechnet.)
+- der Druckverlust im längsten Pfad im Netz. Angabe in Pascal pro Metern.
+- der Druckverlust im Pfad mit dem höchsten gesamten Druckverlust. Angabe in Pascal pro Metern.
+
 
 Nach erfolgreicher Optimierung wird an jedem Rohr der optimale Rohrdurchmesser angezeigt. Zudem sind im Netz besondere Pfade farblich hervorgehoben. Der längste Pfad ist blau gekennzeichnet und der Pfad mit dem meisten Druckverlust ist rot dargestellt.
 
