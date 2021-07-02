@@ -90,7 +90,7 @@ Durch die Tastenkombination STRG+Klick auf ein Netzelement springt die Webanwend
 
 
 ## Optimierung
-Der letzte Reiter `Optimierung` beinhaltet das Ergebnis der Optimierung. Der Reiter wird erst freigeschaltet, nachdem die Optimierung des Fernwärmenetzes abgeschlossen ist. Der Inhalt dieses Reiters ist in vier Sektionen unterteilt.
+Der letzte Reiter `Optimierung` beinhaltet das Ergebnis der Optimierung. Der Reiter wird erst freigeschaltet, nachdem die Optimierung des Fernwärmenetzes abgeschlossen ist. Das genaue Vorgehen und Ziel der Optimierung ist in einem [gesonderten Wiki-Artikel](./../Optimierung) beschrieben. Der Inhalt dieses Reiters ist in vier Sektionen unterteilt.
 
 In der Download Sektion kann ein Excel Bericht mit den wesentlichen Kennzahlen heruntergeladen werden. Die Excel beinhaltet eine Darstellung des Trassenplans, die Kennzahlen je Knoten und Rohrleitungen, sowie einer Übersicht der Kosten.
 
