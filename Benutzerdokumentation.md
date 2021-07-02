@@ -80,8 +80,8 @@ Der Kasten enthält ...
 - der maximale Massenstrom, der am Einspeisepunkt in der Stunde mit dem meisten Energiebedarf anliegt.
 - der maximale Druckverlust, der am Einspeisepunkt in einer Stunde im Jahr anliegt.
 - die maximal benötigte Pumpleistung, die in mindestens einer Stunde im Jahr benötigt wird. (Wird zur Dimensionierung der Pumpe benötigt. Die Berechnung der elektrischen Energie wird Stundengenau mit der jeweils benötigten Leistung ausgerechnet.)
-- der Druckverlust im längsten Pfad im Netz. Angabe in Pascal pro Metern.
-- der Druckverlust im Pfad mit dem höchsten gesamten Druckverlust. Angabe in Pascal pro Metern.
+- der Druckverlust im längsten Pfad im Netz. Angabe in Pascal pro Meter.
+- der Druckverlust im Pfad mit dem höchsten gesamten Druckverlust. Angabe in Pascal pro Meter.
 
 
 Nach erfolgreicher Optimierung wird an jedem Rohr der optimale Rohrdurchmesser angezeigt. Zudem sind im Netz besondere Pfade farblich hervorgehoben. Der längste Pfad ist blau gekennzeichnet und der Pfad mit dem meisten Druckverlust ist rot dargestellt.
