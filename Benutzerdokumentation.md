@@ -15,7 +15,7 @@ Dieser Reiter ermöglicht es die Aufteilung eines Wärmebedarfs mithilfe eines L
 
 TODO Bild
 
-Mit diesem (und in allen anderen) Diagrammen kann interagiert werden. Es können z.B. einzelne einzelne Datenpunkte angezeigt, in das Diagramm herein gezoomt oder Zeitreihen ausgeblendet werden.
+Mit diesem (und in allen anderen) Diagrammen kann interagiert werden. Es können z.B. einzelne Datenpunkte angezeigt, in das Diagramm herein gezoomt oder Zeitreihen ausgeblendet werden.
 
 ## Meta Daten
 Der Reiter `Meta Daten` dient zur Eingabe diverser Parameter, die für die Optimierung benötigt werden. 
@@ -27,7 +27,7 @@ TODO Tabellarische Auflistung aller Parameter, deren Eingabeformat und Beschreib
 | ------------- | ------------  | ------------ | 
 | Temperaturzeitreihe | Auswahl | aus den vergebenen Temperaurzeitreihen kann eine ausgewählt werden, auf der aufbauend die Rechnungen durchgeführt werden |
 | Pumpeninvestitionskosten | Funktion |  |
-| Kosten Wärmeverluste | €/kWh | definiert die Kosten die ein kWh Wärmeverlust kosten|
+| Kosten Wärmeverluste | €/kWh | definiert die Kosten, die ein kWh Wärmeverlust kosten|
 | Auslegungszeit des Netzes | Jahre | legt die Auslegungszeit des Netzes fest|
 | Auslegungszeit der Pumpe | Jahre | |
 | Weighted Average Cost of Capital | % | |
@@ -68,7 +68,7 @@ Ein Rechtsklick auf die Rohrleitung ermöglicht es die Parameter zu bearbeiten o
 
 Am unteren Rand des Bildschirms finden sich drei weitere Buttons. 
 
-Der Button `Wolke ↓` ermöglicht es den aktuellen Stand des modellierten Netzes herunter zu laden. Die heruntergeladene Datei kann zu einem späteren Zeitpunkt über den Button `Wolke ↑` wieder hochgeladen. Dadurch kann das Netz zu einem späteren Zeitpunkt weiter modelliert werden. Die Webanwendung unterstützt Drag & Drop, wodurch das hochladen von Netzen noch einfacherer wird.
+Der Button `Wolke ↓` ermöglicht es den aktuellen Stand des modellierten Netzes herunterzuladen. Die heruntergeladene Datei kann zu einem späteren Zeitpunkt über den Button `Wolke ↑` wieder hochgeladen. Dadurch kann das Netz zu einem späteren Zeitpunkt weiter modelliert werden. Die Webanwendung unterstützt Drag & Drop, wodurch das Hochladen von Netzen noch einfacherer wird.
 
 In dem Ordner `/example` TODO sind bereits einige Beispiele abgelegt, welche mit dem Drag & Drop Verfahren hochgeladen und anschließend optimiert werden können.
 
@@ -76,7 +76,7 @@ Der Button `Optimiere Netz` ermöglicht die Optimierung der Rohrdurchmesser inne
 
 TODO Inhalt des Kastens
 
-Nach erfolgreicher Optimierung wird an jedem Rohr der optimale Rohrdurchmesser angezeigt. Zudem sind im Netz besondere Pfade farblich hervorgehebt. Der längste Pfad ist blau gekennzeichnet und der Pfad mit dem meisten Druckverlust ist rot dargestellt.
+Nach erfolgreicher Optimierung wird an jedem Rohr der optimale Rohrdurchmesser angezeigt. Zudem sind im Netz besondere Pfade farblich hervorgehoben. Der längste Pfad ist blau gekennzeichnet und der Pfad mit dem meisten Druckverlust ist rot dargestellt.
 
 Durch die Tastenkombination STRG+Klick auf ein Netzelement springt die Webanwendung in den Reiter `Optimierung` und zeigt die Optimierungsergebnisse für dieses Netzelement an.
 
