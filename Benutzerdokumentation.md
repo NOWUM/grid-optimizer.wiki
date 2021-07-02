@@ -6,14 +6,12 @@ Für schnellere Berechnungen kann der Grid-Optimizer aber auch auf dem eigenen P
 # Beschreibung der Funktionen
 In den folgenden Abschnitten sind die Funktionen je Ansicht der Webseite detailliert beschrieben.
 
-TODO Bild 
-
 Durch einen Klick auf das Fragezeichen oben links neben dem Logo wird eine interaktive UserTour gestartet, die alle Funktionen noch einmal kurz erklärt.
 
 ## Formel check
 Dieser Reiter ermöglicht es die Aufteilung eines Wärmebedarfs mithilfe eines Lastprofils und einer Temperaturzeitreihe zu prüfen. Nach Eingabe dieser drei Werte kann über den Button „Berechnen“ der Wärmebedarf auf das Jahr verteilt werden. Das Ergebnis wird in dem interaktiven Diagramm darunter dargestellt.
 
-TODO Bild
+[[images/BA-Formelcheck.PNG]]
 
 Mit diesem (und in allen anderen) Diagrammen kann interagiert werden. Es können z.B. einzelne Datenpunkte angezeigt, in das Diagramm herein gezoomt oder Zeitreihen ausgeblendet werden.
 
@@ -61,6 +59,8 @@ TODO Tabellen je Typ mit Parametern Eingabeformat und Beschreibung.
 | Replica | Anzahl Häuser | führt dazu, dass die eingegebene Entnahmestelle n-Mal mit den gleichen Parametern erzeugt wird. Auch das Rohr, welches die Entnahmestelle mit Energie versorgt, wird n-Mal angelegt und entsprechend bei der Optimierung berücksichtigt |
  
 Die angelegten Netzelemente können durch „gedrückt halten und ziehen“ auf dem Brett verschoben und neu angeordnet werden. Durch Doppelklick auf ein Netzelement können die Parameter angesehen/bearbeitet oder das Element gelöscht werden.
+
+[[images/BA-Editor.PNG]]
 
 Nachdem Netzelemente angelegt wurden, können Rohrleitungen zwischen diesen gezogen werden. Die blauen Punkte an einem Netzelement symbolisieren jeweils Ausgänge und die roten Punkte jeweils Eingänge eines Netzelements. Die Leitungen müssen immer von einem blauen zu einem roten Punkt gezogen werden. Nach Verbindung zweier Punkte erscheint ein Fenster, welches nach der Rohrlänge in Metern und der Überdeckungshöhe in Metern fragt. Sobald dieses Fenster gefüllt und bestätigt ist, wird die Rohrleitung angezeigt.
 
