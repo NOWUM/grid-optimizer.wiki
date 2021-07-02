@@ -6,7 +6,8 @@ Für schnellere Berechnungen kann der Grid-Optimizer aber auch auf dem eigenen P
 # Beschreibung der Funktionen
 In den folgenden Abschnitten sind die Funktionen je Ansicht der Webseite detailliert beschrieben.
 
-TODO Bild einfügen
+TODO Bild 
+
 Durch einen Klick auf das Fragezeichen oben links neben dem Logo wird eine interaktive UserTour gestartet, die alle Funktionen noch einmal kurz erklärt.
 
 ## Formel check
@@ -17,26 +18,49 @@ TODO Bild
 Mit diesem (und in allen anderen) Diagrammen kann interagiert werden. Es können z.B. einzelne einzelne Datenpunkte angezeigt, in das Diagramm herein gezoomt oder Zeitreihen ausgeblendet werden.
 
 ## Meta Daten
-Im Reiter `Meta Daten` können diverse Parameter (z.B. Temperaturzeitreihe, verschiedene Kosten für Optimierung, Rohrtypen, ...) spezifiziert werden. 
-Alle Parameter sind bereits mit validen Werten vorbelegt, sodass direkt mit der Modellierung des Netzes begonnen werden kann.
+Der Reiter `Meta Daten` dient zur Eingabe diverser Parameter, die für die Optimierung benötigt werden. 
+
+TODO Tabellarische Auflistung aller Parameter, deren Eingabeformat und Beschreibung.
+
+Alle Parameter sind bereits mit plausiblen Standardwerten vorbelegt, die natürlich jederzeit geändert werden können.
 
 ## Netz abbilden
-Im Reiter `Editor` kann das Netz abgebildet werden. Es können verschiedene Netzpunkte, wie Einspeisepunkt, Knotenpunkt und Entnahmestelle, erstellt und anschließend Rohrleitungen zwischen diesen eingezeichnet werden. 
+Der Reiter `Editor` ermöglicht die Eingabe von Netzeinbauten und Rohrleitungen. 
 
-_Hinweis: Damit der Reiter `Editor` geöffnet werden kann, muss zuvor eine valide Temperaturzeitreihe in dem Reiter `Meta Daten` angegeben werden._
+- **Einspeisepunkt** (InputNode, Grün): Dieses Netzelement bildet einen Erzeuger ab, der Energie in das Netz einspeisen kann. Es können Vorlauf und Rücklauftemperatur in Abhängigkeit der Außentemperatur eingegeben werden.
+- **Kreuzungspunkt** (IntermediateNode, Gelb): Der Kreuzungspunkt modelliert eine Kreuzung, an die mehrere Rohre angeschlossen werden können. Dieser hat keinen eigenständigen Verbrauch.
+- **Entnahmestelle** (OutputNode, Rot): Dieses Netzelement bildet eine oder mehrere identische Entnahmestellen ab, die Energie aus dem Netz entnehmen. Es können der jährliche Wärmebedarf, der Druckverlust (durch z.B. Wärmetauscher), das Lastprofil und die Anzahl der gleichen Entnahmestellen (Replicas) eingestellt werden.
 
-Alternativ zur Erstellung eines neuen Netzes kann ein bereits modelliertes und als `.json` Datei gespeichertes Netz per Drag & Drop oder den Button `Wolke ↑` geladen werden. Die bereits begonnene Modellierung/Optimierung kann so fortgeführt werden.
+Auf der rechten Seite können über die Buttons neue Elemente von den drei Netzeinbauten erzeugt werden. Nach einem Klick auf einen dieser Buttons erscheint eine Eingabemaske, die die notwendigen Parameter abfragt.
 
-Links am Rand gibt es 3 Arten an Netzpunkten einfügen:
-- Mit einem Input kann dem Netz eine Erzeugungsanlage mit einem Namen, einer Vorlauf- und einer Rücklauftemperatur hinzugefügt werden. Die Erzeuger sind im Netz grün dargestellt.
-- Ein Intermediate ist ein Knoten- bzw. Streckenpunkt im Netz, der nur einen Namen hat. Diese werden im Netz gelb dargestellt.
-- Die letzte Art ist ein Output, der einen Kunden mit einem Namen, einem Wärmebedarf, Druckverlust und einem Profil abbildet. Im Netz sind diese rot dargestellt. Ein zusätzlicher Parameter Replikas/Anzahl Häuser ermöglicht es einen Output Node stellvertretend für n Entnahmestellen anzulegen. Sowohl diese Entnamestelle als auch das Rohr, welches zu der Entnahmestelle führt, wird entsprechend oft dupliziert.
+TODO Tabellen je Typ mit Parametern Eingabeformat und Beschreibung.
+- Name
+- Vorlauftemperatur
+- Rücklauftemperatur
+- Wärmebedarf
+- Druckverlust
+- Lastprofil
+- Replica: Führt dazu, dass die eingegebene Entnahmestelle n-Mal mit den gleichen Parametern erzeugt wird. Auch das Rohr, welches die Entnahmestelle mit Energie versorgt, wird n-Mal angelegt und entsprechend bei der Optimierung berücksichtigt.
+ 
+Die angelegten Netzelemente können durch „gedrückt halten und ziehen“ auf dem Brett verschoben und neu angeordnet werden. Durch Doppelklick auf ein Netzelement können die Parameter angesehen/bearbeite oder das Element gelöscht werden.
 
-Die Elemente können auf dem Brett nach belieben angeordnet werden. Dazu muss das Element mit der Maus gepackt und verschoben werden. Die Parameter je Netzpunkt können durch einen Doppelklick auf das jeweilige Element geändert werden. 
+Nachdem Netzelemente angelegt wurden, können Rohrleitungen zwischen diesen gezogen werden. Die blauen Punkte an einem Netzelement symbolisieren jeweils Ausgänge und die roten Punkte jeweils Eingänge eines Netzelements. Die Leitungen müssen immer von einem blauen zu einem roten Punkt gezogen werden. Nach Verbindung zweier Punkte erscheint ein Fenster, welches nach der Rohrlänge in Metern und der Überdeckungshöhe in Metern fragt. Sobald dieses Fenster gefüllt und bestätigt ist, wird die Rohrleitung angezeigt.
 
-Um diese Netzpunkte zu verknüpfen, werden Verbindungen (ausgehend vom roten Kasten des Ausgangspunktes zu einem blauen Eingangspunkt) gezogen. Diese stellen Leitungen dar und werden deshalb mit einer Rohrlänge, die eingegeben wird, versehen.
+Ein Rechtsklick auf die Rohrleitung ermöglicht es die Parameter zu bearbeiten oder die gesamte Rohrleitung zu entfernen.
 
-Jederzeit kann der aktuelle Stand des erzeugten Netzes über den Button `Wolke ↓` als `.json` Datei heruntergeladen und so für die spätere Verwendung gespeichert werden.
+Am unteren Rand des Bildschirms finden sich drei weitere Buttons. 
+
+Der Button `Wolke ↓` ermöglicht es den aktuellen Stand des modellierten Netzes herunter zu laden. Die heruntergeladene Datei kann zu einem späteren Zeitpunkt über den Button `Wolke ↑` wieder hochgeladen. Dadurch kann das Netz zu einem späteren Zeitpunkt weiter modelliert werden. Die Webanwendung unterstützt Drag & Drop, wodurch das hochladen von Netzen noch einfacherer wird.
+
+In dem Ordner `/example` TODO sind bereits einige Beispiele abgelegt, welche mit dem Drag & Drop Verfahren hochgeladen und anschließend optimiert werden können.
+
+Der Button `Optimiere Netz` ermöglicht die Optimierung der Rohrdurchmesser innerhalb des modellierten Fernwärmenetzes. Nach dem Start erscheint auf der linken Seite ein Kasten, mit dem Fortschritt der Optimierung. 
+
+TODO Inhalt des Kastens
+
+Nach erfolgreicher Optimierung wird an jedem Rohr der optimale Rohrdurchmesser angezeigt. Zudem sind im Netz besondere Pfade farblich hervorgehebt. Der längste Pfad ist blau gekennzeichnet und der Pfad mit dem meisten Druckverlust ist rot dargestellt.
+
+Durch die Tastenkombination STRG+Klick auf ein Netzelement springt die Webanwendung in den Reiter `Optimierung` und zeigt die Optimierungsergebnisse für dieses Netzelement an.
 
 
 ## Optimierung
